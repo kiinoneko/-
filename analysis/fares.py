@@ -38,6 +38,7 @@ def compare(catalog, operator, on, origin, destination, splits=(), ticket="paper
         option = price([origin, stop, destination])
         if through["status"] == option["status"] == "matched":
             option["difference_yen"] = option["amount_yen"] - through["amount_yen"]
+            option["savings_yen"] = max(0, -option["difference_yen"])
         options.append(option)
     refs = sorted({sid for row in used.values() for sid in citations(row)})
     return {"schema_version": 1, "operator_id": operator, "on": on,

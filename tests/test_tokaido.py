@@ -88,7 +88,8 @@ class TokaidoTest(TestCase):
                 origin = distances("line_origin_km")
                 self.assertEqual({s: origin[s] - Decimal("104.6") for s in ids}, offset)
                 parts = {r["conditions"]["section_id"]: Decimal(str(r["value"]))
-                         for r in self.select("section_length_km", rows=both)}
+                         for r in self.select("section_length_km", rows=both)
+                         if r["subject_id"] == MAIN}
                 self.assertEqual(sum(parts.values()), Decimal(total))
                 for row in self.select("section_id"):
                     if row["subject_id"] == MAIN:
@@ -98,7 +99,7 @@ class TokaidoTest(TestCase):
 
     def test_seven_sections(self):
         bounds = [(1, 76), (76, 91), (1, 51), (51, 43), (43, 26), (26, 11), (85, 112)]
-        sections = self.select("section_id")
+        sections = [r for r in self.select("section_id") if r["subject_id"] in (MAIN, BRANCH)]
         self.assertEqual(len(sections), 7)
         self.assertEqual({r["value"]: (r["conditions"]["from"], r["conditions"]["to"])
                           for r in sections},
@@ -147,7 +148,8 @@ class TokaidoTest(TestCase):
 
     def test_special_fare_and_adjustments(self):
         bases = {(c["from"], c["to"]): r["value"] for r in self.select("base_yen")
-                 if r["subject_id"] == "jr:RULE-SPECIAL" for c in [r["conditions"]]}
+                 if r["subject_id"] == "jr:RULE-SPECIAL" for c in [r["conditions"]]
+                 if c["from"] in self.main and c["to"] in self.main}
         self.assertEqual(len(bases), 21)
         self.assertEqual(bases[station(74), station(76)], 170)
         self.assertEqual(bases[station(76), station(82)], 470)
@@ -162,11 +164,13 @@ class TokaidoTest(TestCase):
 
     def test_ic_not_interchangeable_across_boundaries(self):
         areas = {(r["conditions"]["route_id"], r["conditions"]["from"], r["conditions"]["to"])
-                 for r in self.select("ic_area") if r["value"] == "TOICA"}
+                 for r in self.select("ic_area") if r["value"] == "TOICA"
+                 and r["conditions"]["route_id"] in (MAIN, BRANCH, TAKETOYO)}
         self.assertEqual(areas, {(MAIN, station(11), station(91)), (BRANCH, station(85), station(112)),
                                  (TAKETOYO, station(1), station(10))})
         self.assertEqual({(r["conditions"]["boundary"], r["conditions"]["other_area"]): r["value"]
-                          for r in self.select("sf_cross_area")},
+                          for r in self.select("sf_cross_area")
+                          if r["conditions"]["boundary"] in self.main},
                          {(station(11), "Suica"): False, (station(91), "ICOCA"): False})
         for on, expected in [("2025-03-14", False), ("2025-03-15", True)]:
             records = self.catalog.query(OP, on, "jr:RULE-TOICA")["records"]
@@ -206,7 +210,8 @@ class TokaidoTest(TestCase):
                              station(22 if cal == "weekday" else 26))
         for on, count in [("2026-03-13", 0), ("2026-03-14", 4), ("2026-03-15", 4)]:
             rows = self.catalog.query(OP, on, station(76), kind="timetable", calendar="weekend_holiday")
-            self.assertEqual(len(rows["records"]), count)
+            self.assertEqual(sum(r["conditions"]["route_id"] == MAIN
+                                 for r in rows["records"]), count)
 
     def test_scheduled_connections_are_not_minimum_transfer_times(self):
         for row in self.select("scheduled_interval_minutes"):

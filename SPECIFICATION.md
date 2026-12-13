@@ -96,3 +96,9 @@
 `trace --operator ID --on YYYY-MM-DD --from 駅ID --to 駅ID --via 路線ID` は `--via` を乗車順に繰り返す。区間両端を含む `stations`、接続駅IDの `junctions` と根拠を返す。接続は両方の路線に同一駅IDがあり、相互の接続記録がある場合に限る。接続駅は1回だけ出力する。`record_ids` は駅名と駅順、`connection_ids` は接続根拠のレコードID。
 
 同一路線の再指定と同駅発着は入力エラー。日付に対応した駅名・連続した順序・接続が欠ける場合は `no_data`、乗換駅が複数なら `ambiguous`。列車の停車駅、運行可否、経路の優劣は判定しない。[実行例](companies/jr-central/tokaido.md)を参照。
+
+## 第004号の補足
+
+- `compare` は額が揃った各分割案に `savings_yen` を追加する。値は `max(0, -difference_yen)`。0は同額または割高を示す。欠測や複数経路で比較できない場合は両フィールドを返さない。登録済みの2枚と通し額だけを比較する。既存の応答に項目を追加するため規格v1を維持する。
+- 関西本線は路線起点と収録起点が名古屋で一致し、駅別累計を `line_origin_km` に一本化する。`track_layout` の全線区分と分岐点を含む区間別候補は別に管理する。未確認の区間を単線とみなさない。
+- `counter_hours` は駅での販売時間と閉鎖時間。`transfer` の `next_route` は同一駅での乗換先路線。`pass_valid` は指定企画券の対象区間での有効性、`ic_accepted` は指定媒体の利用可否。`announced_expansion` は公表時の計画のみを表し、`ic_area` の範囲を変更しない。`seat_restriction` は対象期間・列車の座席条件に限る。

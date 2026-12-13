@@ -73,7 +73,11 @@ class TaketoyoTest(TestCase):
         self.assertEqual(out["splits"][0]["unresolved"], [station(9), station(73)])
         self.assertIsNone(out["splits"][0]["amount_yen"])
         self.assertNotIn("difference_yen", out["splits"][0])
-        for on, ticket in [("2026-12-12", "paper"), ("2026-12-14", "paper"), (DAY, "ic")]:
+        # A second, independent observation is now available on the 14th.
+        next_day = compare(self.catalog, OP, "2026-12-14", station(10), station(76))
+        self.assertEqual(next_day["through"]["amount_yen"], 780)
+        self.assertEqual(next_day["records"][0]["source_id"], "S090")
+        for on, ticket in [("2026-12-12", "paper"), ("2026-12-15", "paper"), (DAY, "ic")]:
             out = compare(self.catalog, OP, on, station(10), station(76), ticket=ticket)
             self.assertEqual(out["through"]["status"], "no_data")
             self.assertEqual(out["sources"], [])
