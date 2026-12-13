@@ -53,7 +53,8 @@ class TaketoyoTest(TestCase):
             self.assertEqual(values[station(i), "line_origin_km"], total)
         self.assertEqual(total, Decimal("19.3"))
         self.assertEqual(values[station(9), "converted_km"], Decimal("17.9"))
-        self.assertFalse(any(r["attribute"] == "previous_segment_km" for r in self.rows))
+        self.assertFalse(any(r["attribute"] == "previous_segment_km" for r in self.rows
+                             if r["conditions"].get("route_id") == LINE))
 
     def test_trip_and_splits(self):
         for a, b, amount in [(10, 1, 340), (10, 76, 780), (9, 76, 690)]:
@@ -67,7 +68,9 @@ class TaketoyoTest(TestCase):
         self.assertTrue(all(r["status"] == "verified" for r in result["records"]))
 
     def test_incomplete_split_different_day_and_unverified_ic(self):
-        out = compare(self.catalog, OP, DAY, station(9), station(76), [station(1)])
+        # Higashi-Narawa to Obu is now priced. Atsuta still lacks the first leg.
+        out = compare(self.catalog, OP, DAY, station(9), station(76), [station(73)])
+        self.assertEqual(out["splits"][0]["unresolved"], [station(9), station(73)])
         self.assertIsNone(out["splits"][0]["amount_yen"])
         self.assertNotIn("difference_yen", out["splits"][0])
         for on, ticket in [("2026-12-12", "paper"), ("2026-12-14", "paper"), (DAY, "ic")]:
@@ -84,7 +87,8 @@ class TaketoyoTest(TestCase):
             on = "2026-12-14" if cal == "weekday" else DAY
             for i, first, last in [(10, "05:24", "22:59"), (1, "05:57", "23:47")]:
                 result = self.catalog.query(OP, on, station(i), kind="timetable", calendar=cal)
-                slots = {r["conditions"]["role"]: r["value"] for r in result["records"]}
+                slots = {r["conditions"]["role"]: r["value"] for r in result["records"]
+                         if r["conditions"]["route_id"] == LINE}
                 self.assertEqual((slots["first"], slots["last"]), (first, last))
                 if i == 10:
                     self.assertEqual(slots["first_nagoya_direct"], direct)

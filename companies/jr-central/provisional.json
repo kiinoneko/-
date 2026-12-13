@@ -810,5 +810,5085 @@
     "checked_at": "2026-12-13",
     "updated_at": "2026-12-13",
     "pending_reason": "二次資料のIC優先表示。TOICAの当該区間の実引去額を一次資料で未照合。"
+  },
+  {
+    "record_id": "JRC-CA-SECTION-KM-01",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-002",
+    "attribute": "section_length_km",
+    "conditions": {
+      "section_id": "jr:JRC-002-S01"
+    },
+    "value": 19.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表・東京起点の大府と名古屋の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料の営業キロ差。現行の公式区間値は未照合。"
+  },
+  {
+    "record_id": "JRC-CA-SECTION-KM-02",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-002",
+    "attribute": "section_length_km",
+    "conditions": {
+      "section_id": "jr:JRC-002-S02"
+    },
+    "value": 79.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表・東京起点の名古屋と米原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料の営業キロ差。現行の公式区間値は未照合。"
+  },
+  {
+    "record_id": "JRC-CA-SECTION-KM-03",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-002",
+    "attribute": "section_length_km",
+    "conditions": {
+      "section_id": "jr:JRC-002-S03"
+    },
+    "value": 52.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表・東京起点の大府と豊橋の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料の営業キロ差。現行の公式区間値は未照合。"
+  },
+  {
+    "record_id": "JRC-CA-SECTION-KM-04",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-002",
+    "attribute": "section_length_km",
+    "conditions": {
+      "section_id": "jr:JRC-002-S04"
+    },
+    "value": 36.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表・東京起点の豊橋と浜松の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料の営業キロ差。現行の公式区間値は未照合。"
+  },
+  {
+    "record_id": "JRC-CA-SECTION-KM-05",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-002",
+    "attribute": "section_length_km",
+    "conditions": {
+      "section_id": "jr:JRC-002-S05"
+    },
+    "value": 76.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表・東京起点の浜松と静岡の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料の営業キロ差。現行の公式区間値は未照合。"
+  },
+  {
+    "record_id": "JRC-CA-SECTION-KM-06",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-002",
+    "attribute": "section_length_km",
+    "conditions": {
+      "section_id": "jr:JRC-002-S06"
+    },
+    "value": 75.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表・東京起点の静岡と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料の営業キロ差。現行の公式区間値は未照合。"
+  },
+  {
+    "record_id": "JRC-CA-001-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 241.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大府と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-001-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大府と逢妻の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-069-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000069",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 349.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 共和",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-069-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000069",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 244.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 共和と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-069-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000069",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 共和と大府の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-070-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000070",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 351.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 南大高",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-070-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000070",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 247.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 南大高と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-070-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000070",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 南大高と共和の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-071-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000071",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 353.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大高",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-071-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000071",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 249.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大高と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-071-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000071",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 1.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大高と南大高の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-072-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000072",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 356.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 笠寺",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-072-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000072",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 252.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 笠寺と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-072-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000072",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 笠寺と大高の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-073-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000073",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 256.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 熱田と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-073-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000073",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 熱田と笠寺の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-074-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 258.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 金山と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-074-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 1.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 金山と熱田の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-075-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000075",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 363.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 尾頭橋",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-075-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000075",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 259.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 尾頭橋と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-075-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000075",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 0.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 尾頭橋と金山の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-076-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000076",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 261.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 名古屋と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-076-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000076",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 名古屋と尾頭橋の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-077-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000077",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 370.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 枇杷島",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-077-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000077",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 265.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 枇杷島と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-077-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000077",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 枇杷島と名古屋の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-078-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000078",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 373.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 清洲",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-078-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000078",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 269.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 清洲と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-078-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000078",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 清洲と枇杷島の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-079-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000079",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 377.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 稲沢",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-079-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000079",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 272.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 稲沢と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-079-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000079",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 稲沢と清洲の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-080-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000080",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 383.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 尾張一宮",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-080-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000080",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 278.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 尾張一宮と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-080-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000080",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 6.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 尾張一宮と稲沢の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-081-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000081",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 388.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 木曽川",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-081-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000081",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 284.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 木曽川と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-081-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000081",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 木曽川と尾張一宮の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-082-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000082",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 396.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 岐阜",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-082-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000082",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 291.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 岐阜と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-082-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000082",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 7.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 岐阜と木曽川の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-083-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000083",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 399.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西岐阜",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-083-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000083",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 294.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西岐阜と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-083-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000083",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西岐阜と岐阜の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-084-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000084",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 402.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 穂積",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-084-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000084",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 297.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 穂積と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-084-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000084",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 穂積と西岐阜の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-085-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000085",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 410.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大垣",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-085-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000085",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 305.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大垣と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-085-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000085",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 7.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 大垣と穂積の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-086-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000086",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 418.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 垂井",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-086-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000086",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 313.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 垂井と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-086-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000086",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 8.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 垂井と大垣の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-087-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000087",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 423.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 関ケ原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-087-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000087",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 319.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 関ケ原と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-087-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000087",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 関ケ原と垂井の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-088-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000088",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 430.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 柏原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-088-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000088",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 326.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 柏原と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-088-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000088",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 7.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 柏原と関ケ原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-089-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000089",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 435.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 近江長岡",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-089-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000089",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 330.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 近江長岡と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-089-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000089",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 近江長岡と柏原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-090-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000090",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 439.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 醒ケ井",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-090-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000090",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 335.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 醒ケ井と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-090-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000090",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 醒ケ井と近江長岡の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-091-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000091",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 445.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 米原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-091-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000091",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 6.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 米原と醒ケ井の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-051-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000051",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 293.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 豊橋",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-051-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000051",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 189.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 豊橋と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-051-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000051",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 6.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 豊橋と二川の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-052-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000052",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 298.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西小坂井",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-052-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000052",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 193.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西小坂井と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-052-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000052",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西小坂井と豊橋の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-053-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000053",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 302.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 愛知御津",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-053-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000053",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 197.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 愛知御津と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-053-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000053",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 愛知御津と西小坂井の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-054-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000054",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 305.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河大塚",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-054-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000054",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 200.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河大塚と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-054-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000054",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河大塚と愛知御津の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-055-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000055",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 308.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河三谷",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-055-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000055",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 203.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河三谷と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-055-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000055",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河三谷と三河大塚の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-056-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000056",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 310.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 蒲郡",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-056-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000056",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 206.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 蒲郡と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-056-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000056",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 蒲郡と三河三谷の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-057-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000057",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 312.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河塩津",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-057-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000057",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 208.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河塩津と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-057-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000057",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河塩津と蒲郡の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-058-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000058",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 315.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三ケ根",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-058-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000058",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 210.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三ケ根と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-058-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000058",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三ケ根と三河塩津の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-059-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000059",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 318.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 幸田",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-059-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000059",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 213.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 幸田と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-059-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000059",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 幸田と三ケ根の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-060-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000060",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 321.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 相見",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-060-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000060",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 217.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 相見と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-060-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000060",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 相見と幸田の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-061-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000061",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 325.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 岡崎",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-061-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000061",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 221.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 岡崎と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-061-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000061",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 岡崎と相見の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-062-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000062",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 330.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西岡崎",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-062-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000062",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 225.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西岡崎と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-062-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000062",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西岡崎と岡崎の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-063-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000063",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 333.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 安城",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-063-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000063",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 229.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 安城と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-063-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000063",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 安城と西岡崎の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-064-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000064",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 336.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河安城",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-064-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000064",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 231.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河安城と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-064-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000064",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三河安城と安城の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-065-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000065",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 338.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東刈谷",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-065-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000065",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 233.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東刈谷と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-065-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000065",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 1.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東刈谷と三河安城の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-066-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000066",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 339.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 野田新町",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-066-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000066",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 235.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 野田新町と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-066-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000066",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 1.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 野田新町と東刈谷の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-067-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000067",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 341.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 刈谷",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-067-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000067",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 237.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 刈谷と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-067-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000067",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 1.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 刈谷と野田新町の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-068-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000068",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 343.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 逢妻",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-068-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000068",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 238.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 逢妻と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-068-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000068",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 1.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 逢妻と刈谷の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-043-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000043",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 257.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 浜松",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-043-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000043",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 152.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 浜松と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-043-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000043",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 浜松と天竜川の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-044-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000044",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 262.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 高塚",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-044-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000044",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 157.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 高塚と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-044-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000044",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 高塚と浜松の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-045-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000045",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 267.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 舞阪",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-045-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000045",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 162.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 舞阪と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-045-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000045",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 舞阪と高塚の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-046-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000046",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 269.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 弁天島",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-046-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000046",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 165.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 弁天島と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-046-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000046",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 弁天島と舞阪の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-047-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000047",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 272.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新居町",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-047-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000047",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 168.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新居町と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-047-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000047",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新居町と弁天島の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-048-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000048",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 276.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 鷲津",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-048-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000048",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 172.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 鷲津と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-048-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000048",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 鷲津と新居町の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-049-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000049",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 282.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新所原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-049-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000049",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 177.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新所原と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-049-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000049",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新所原と鷲津の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-050-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000050",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 286.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 二川",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-050-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000050",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 182.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 二川と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-050-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000050",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 二川と新所原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-026-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000026",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 180.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 静岡",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-026-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000026",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 75.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 静岡と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-026-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000026",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 静岡と東静岡の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-027-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000027",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 184.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 安倍川",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-027-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000027",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 79.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 安倍川と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-027-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000027",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 安倍川と静岡の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-028-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000028",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 186.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 用宗",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-028-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000028",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 82.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 用宗と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-028-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000028",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 用宗と安倍川の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-029-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000029",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 193.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 焼津",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-029-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000029",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 89.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 焼津と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-029-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000029",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 7.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 焼津と用宗の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-030-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000030",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 197.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西焼津",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-030-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000030",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 92.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西焼津と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-030-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000030",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 西焼津と焼津の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-031-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000031",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 200.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 藤枝",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-031-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000031",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 95.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 藤枝と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-031-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000031",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 藤枝と西焼津の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-032-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000032",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 204.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 六合",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-032-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000032",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 100.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 六合と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-032-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000032",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 六合と藤枝の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-033-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000033",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 207.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 島田",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-033-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000033",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 103.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 島田と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-033-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000033",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 島田と六合の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-034-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000034",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 212.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 金谷",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-034-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000034",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 108.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 金谷と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-034-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000034",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 金谷と島田の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-035-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000035",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 222.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 菊川",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-035-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000035",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 117.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 菊川と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-035-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000035",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 9.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 菊川と金谷の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-036-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000036",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 229.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 掛川",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-036-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000036",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 124.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 掛川と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-036-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000036",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 7.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 掛川と菊川の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-037-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000037",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 234.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 愛野",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-037-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000037",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 130.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 愛野と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-037-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000037",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 愛野と掛川の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-038-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000038",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 238.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 袋井",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-038-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000038",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 133.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 袋井と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-038-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000038",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 袋井と愛野の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-039-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000039",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 242.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 御厨",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-039-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000039",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 138.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 御厨と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-039-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000039",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 御厨と袋井の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-040-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000040",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 245.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 磐田",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-040-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000040",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 141.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 磐田と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-040-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000040",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 磐田と御厨の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-041-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000041",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 248.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 豊田町",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-041-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000041",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 144.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 豊田町と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-041-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000041",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 豊田町と磐田の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-042-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000042",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 252.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 天竜川",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-042-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000042",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 148.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 天竜川と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-042-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000042",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 天竜川と豊田町の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-011-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000011",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 104.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 熱海",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-109-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000109",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 114.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 函南",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-109-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000109",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 9.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 函南と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-109-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000109",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 9.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 函南と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-110-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000110",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 120.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三島",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-110-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000110",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 16.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三島と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-110-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000110",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 6.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 三島と函南の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-012-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000012",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 126.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 沼津",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-012-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000012",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 21.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 沼津と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-012-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000012",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 沼津と三島の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-013-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000013",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 130.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 片浜",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-013-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000013",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 25.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 片浜と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-013-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000013",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 片浜と沼津の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-014-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000014",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 132.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-014-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000014",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 28.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 原と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-014-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000014",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 原と片浜の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-015-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000015",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 137.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東田子の浦",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-015-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000015",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 32.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東田子の浦と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-015-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000015",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東田子の浦と原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-016-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000016",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 141.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 吉原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-016-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000016",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 36.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 吉原と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-016-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000016",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 吉原と東田子の浦の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-017-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000017",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 146.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 富士",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-017-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000017",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 41.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 富士と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-017-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000017",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 富士と吉原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-018-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000018",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 149.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 富士川",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-018-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000018",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 45.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 富士川と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-018-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000018",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 富士川と富士の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-019-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000019",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 152.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新蒲原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-019-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000019",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 47.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新蒲原と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-019-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000019",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 新蒲原と富士川の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-020-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000020",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 154.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 蒲原",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-020-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000020",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 50.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 蒲原と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-020-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000020",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 2.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 蒲原と新蒲原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-021-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000021",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 158.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 由比",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-021-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000021",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 53.8,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 由比と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-021-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000021",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 由比と蒲原の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-022-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000022",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 164.3,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 興津",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-022-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000022",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 59.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 興津と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-022-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000022",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.9,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 興津と由比の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-023-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000023",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 169.0,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 清水",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-023-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000023",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 64.4,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 清水と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-023-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000023",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 4.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 清水と興津の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-024-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000024",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 174.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 草薙",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-024-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000024",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 69.6,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 草薙と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-024-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000024",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 5.2,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 草薙と清水の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-025-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000025",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 177.7,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東静岡",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-025-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000025",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 73.1,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東静岡と熱海の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-CA-025-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000025",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": 3.5,
+    "status": "provisional",
+    "source_id": "S002",
+    "locator": "駅別距離表 東京起点 東静岡と草薙の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-AK-111-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000111",
+    "attribute": "section_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-002-A"
+    },
+    "value": 3.4,
+    "status": "provisional",
+    "source_id": "S046",
+    "locator": "大垣～美濃赤坂 営業キロ欄 荒尾と大垣の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-AK-111-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000111",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002-A"
+    },
+    "value": 3.4,
+    "status": "provisional",
+    "source_id": "S046",
+    "locator": "大垣～美濃赤坂 営業キロ欄 荒尾と大垣の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
+  },
+  {
+    "record_id": "JRC-AK-112-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000112",
+    "attribute": "previous_segment_km",
+    "conditions": {
+      "route_id": "jr:JRC-002-A"
+    },
+    "value": 1.6,
+    "status": "provisional",
+    "source_id": "S046",
+    "locator": "大垣～美濃赤坂 営業キロ欄 美濃赤坂と荒尾の差",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "pending_reason": "二次資料に基づくキロ程。現行の公式駅別キロ程表と適用期間の照合が必要。"
   }
 ]

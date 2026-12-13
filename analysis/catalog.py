@@ -86,6 +86,15 @@ def check_periods(records):
         if row["kind"] == "station" and row["attribute"] in ("sequence", "station_number"):
             slot = ("route_slot", row["conditions"]["route_id"], row["attribute"], row["value"])
             groups[slot].append(entry)
+        if row["kind"] == "route" and row["attribute"] == "section_id":
+            groups["section_id", row["value"]].append(entry)
+        # A departure slot cannot acquire two destinations or train classes
+        # for the same calendar just by adding a different condition.
+        if row["kind"] == "timetable" and conditions.get("scope") == "local_rapid":
+            if conditions.get("role") in ("first", "last"):
+                slot = tuple(conditions.get(k) for k in
+                             ("route_id", "direction", "calendar", "role"))
+                groups["local_rapid", row["subject_id"], row["attribute"], slot].append(entry)
 
     for intervals in groups.values():
         last = {}
@@ -155,6 +164,10 @@ class Catalog:
             cond = row["conditions"]
             if row["subject_id"] != cond["from"] or cond["from"] == cond["to"]:
                 raise ValueError(f"{rid}: 発駅・着駅と対象IDが不整合です")
+        if row["kind"] == "station" and row["attribute"] == "connecting_route":
+            target = row["conditions"].get("to")
+            if target is not None and row["value"] != target:
+                raise ValueError(f"{rid}: 接続相手の路線IDが不一致です")
         basis = row.get("period_basis")
         if basis == "observation" and (not row["valid_from"] or row["valid_from"] != row["valid_to"]):
             raise ValueError(f"{rid}: 観測は対象の1日だけに限定してください")

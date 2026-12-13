@@ -8,6 +8,7 @@ from jsonschema.exceptions import SchemaError
 
 from .catalog import Catalog, STATES, read_json
 from .fares import compare
+from .routes import trace
 
 
 def main():
@@ -30,6 +31,12 @@ def main():
     fares.add_argument("--to", dest="destination", required=True)
     fares.add_argument("--split", action="append", default=[], help="分割候補1駅。複数回指定可")
     fares.add_argument("--ticket", choices=["paper", "ic"], default="paper")
+    path = commands.add_parser("trace", help="指定した路線順で確認済みの駅配列と接続駅を照会")
+    path.add_argument("--operator", required=True)
+    path.add_argument("--on", required=True)
+    path.add_argument("--from", dest="origin", required=True)
+    path.add_argument("--to", dest="destination", required=True)
+    path.add_argument("--via", action="append", required=True, help="路線ID。乗車順に指定")
     args = cli.parse_args()
     try:
         catalog = Catalog()
@@ -39,6 +46,8 @@ def main():
             result = {"status": "ok", "sources": len(catalog.sources), **counts}
         elif args.command == "register":
             result = catalog.register(read_json(args.file), args.write)
+        elif args.command == "trace":
+            result = trace(catalog, args.operator, args.on, args.origin, args.destination, args.via)
         elif args.command == "compare":
             result = compare(catalog, args.operator, args.on, args.origin, args.destination,
                              args.split, args.ticket)

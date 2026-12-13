@@ -80,3 +80,19 @@
 `compare --operator ID --on YYYY-MM-DD --from 駅ID --to 駅ID` は確認済みの大人片道額を返す。`--ticket` は既定で `paper`。複数の `--split 駅ID` はそれぞれ独立した1駅分割案を表す。
 
 `through` が通し、`splits` が候補別の合計。`difference_yen` は分割額から通し額を引いた値。どちらかが不明なら差額を出さない。照合する条件は発着、経路、人数区分、券種だけの標準レコードに限定する。複数経路が残る場合は `ambiguous`、不足なら `no_data` とし、該当区間を `unresolved` で示す。逆向きの料金、乗換可能性、未登録区間の推計は扱わない。実行例は [引継書](HANDOVER.md) を参照する。
+
+## 第003号の拡張
+
+駅を重複させず本線・支線と運行系統を扱うため、v1の属性と条件を追加する。既存の登録・照会形式とIDは維持する。
+
+- `section_id` は調査区間のID。路線を対象に `from` と `to` で両端を表し、区間IDの重複期間を検査する。別線の設備は対象路線に `conditions.section_id` と両端を指定する。`length_km` は区間別の実長、`network_length_km` は別線等を含む公表総延長。区間分割時の距離は `section_length_km` で管理する。
+- 駅の `section_origin_km` は収録路線の起点から測る。優先区間の境界でリセットしない。東京起点の `line_origin_km` と区別する。番号の表示を確認できない路線は `numbering_status` に `not_shown`、本線番号だけを参照する場合は `main_only`。仮の番号や空文字を発行しない。
+- 複数の `connecting_route` は `conditions.to` を相手の路線IDとし、値と一致させる。`none` の `scope=jr_passenger` は同じ駅での他のJR旅客線だけを対象とする。外部IDは当基盤の参照用で、相手側とのID対応は連携時に合意する。駅外の `transfer` は駅IDで方向を表す。`walk_minutes` は徒歩目安、`scheduled_interval_minutes` は特定の照会で同駅における着発時刻の差。どちらも接続を保証しない。
+- `boundary_operator` は隣接事業者、`adjacent_ic_area` は隣接ICエリア。`ic_area` は対象区間を両端込みで示す。`sf_cross_area` はIC残額でのエリアまたぎ可否で、定期券の可否や引去額とは独立。`rule.base_yen` は規則上の額で、`compare` には `fare.amount_yen` だけを使う。
+- `timetable` の `scope=local_rapid` は普通・快速系を対象とする。同駅・路線・方向・曜日区分・発着別で `first` と `last` は期間内に各1件。行先や種別が異なる場合も競合を検出する。`train_class` は発駅掲示での種別。深夜0時台の `day_offset=1` は指定した運行日の翌日。
+
+### 路線を指定した駅順の照会
+
+`trace --operator ID --on YYYY-MM-DD --from 駅ID --to 駅ID --via 路線ID` は `--via` を乗車順に繰り返す。区間両端を含む `stations`、接続駅IDの `junctions` と根拠を返す。接続は両方の路線に同一駅IDがあり、相互の接続記録がある場合に限る。接続駅は1回だけ出力する。`record_ids` は駅名と駅順、`connection_ids` は接続根拠のレコードID。
+
+同一路線の再指定と同駅発着は入力エラー。日付に対応した駅名・連続した順序・接続が欠ける場合は `no_data`、乗換駅が複数なら `ambiguous`。列車の停車駅、運行可否、経路の優劣は判定しない。[実行例](companies/jr-central/tokaido.md)を参照。
