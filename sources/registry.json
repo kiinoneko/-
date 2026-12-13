@@ -1,0 +1,90 @@
+[
+  {
+    "source_id": "S004",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "ＪＲ東海の路線図",
+    "url": "https://railway.jr-central.co.jp/route-map/",
+    "type": "official",
+    "role": "index",
+    "edition": null,
+    "checked_at": "2026-12-13"
+  },
+  {
+    "source_id": "S005",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "きっぷのルール",
+    "url": "https://railway.jr-central.co.jp/ticket-rule/",
+    "type": "official",
+    "role": "index",
+    "edition": null,
+    "checked_at": "2026-12-13"
+  },
+  {
+    "source_id": "S006",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "お得なきっぷ一覧",
+    "url": "https://railway.jr-central.co.jp/tickets/list1.html",
+    "type": "official",
+    "role": "index",
+    "edition": null,
+    "checked_at": "2026-12-13"
+  },
+  {
+    "source_id": "S007",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "各駅の時刻表",
+    "url": "https://railway.jr-central.co.jp/time-schedule/search/",
+    "type": "official",
+    "role": "index",
+    "edition": null,
+    "checked_at": "2026-12-13"
+  },
+  {
+    "source_id": "S008",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "運送約款",
+    "url": "https://railway.jr-central.co.jp/ticket-rule/carriage/index.html",
+    "type": "official",
+    "role": "index",
+    "edition": null,
+    "checked_at": "2026-12-13"
+  },
+  {
+    "source_id": "S009",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "東海旅客鉄道株式会社 旅客営業規則",
+    "url": "https://railway.jr-central.co.jp/ticket-rule/cjr-regulation/index.html",
+    "type": "official",
+    "role": "index",
+    "edition": "2026-10-01現在（S008の掲載表示）",
+    "checked_at": "2026-12-13"
+  },
+  {
+    "source_id": "S010",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "旅客営業規則 総則（第1条～第11条）",
+    "url": "https://railway.jr-central.co.jp/ticket-rule/cjr-regulation/_pdf/000044969.pdf",
+    "type": "official",
+    "role": "evidence",
+    "edition": "2026-10-01現在（S008の掲載表示）",
+    "checked_at": "2026-12-13"
+  },
+  {
+    "source_id": "S011",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "旅客営業規則 普通旅客運賃（第77条～第94条）",
+    "url": "https://railway.jr-central.co.jp/ticket-rule/cjr-regulation/_pdf/000044978.pdf",
+    "type": "official",
+    "role": "evidence",
+    "edition": "2026-10-01現在（S008の掲載表示）",
+    "checked_at": "2026-12-13"
+  }
+]

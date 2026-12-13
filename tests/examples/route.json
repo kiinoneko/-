@@ -1,0 +1,17 @@
+{
+  "record_id": "JRC-ROUTE-000001",
+  "operator_id": "jr-central",
+  "kind": "route",
+  "subject_id": "jr:JRC-001",
+  "attribute": "name",
+  "conditions": {},
+  "value": "武豊線",
+  "status": "provisional",
+  "source_id": "S007",
+  "locator": "お知らせ／時刻表の提供範囲／武豊線",
+  "valid_from": null,
+  "valid_to": null,
+  "checked_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "pending_reason": "索引に路線名の記載あり。適用開始日と根拠資料を未照合。"
+}

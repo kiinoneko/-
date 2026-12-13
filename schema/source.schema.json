@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "交通情報基盤 v1 出典1件",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id", "operator_id", "publisher", "title", "url",
+    "type", "role", "edition", "checked_at"
+  ],
+  "properties": {
+    "source_id": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]*$"},
+    "operator_id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "publisher": {"type": "string", "pattern": "\\S"},
+    "title": {"type": "string", "pattern": "\\S"},
+    "url": {"type": "string", "pattern": "^https?://[^\\s/]+(/[^\\s]*)?$"},
+    "type": {"enum": ["official", "secondary"]},
+    "role": {"enum": ["index", "evidence"]},
+    "edition": {"type": ["string", "null"], "pattern": "\\S"},
+    "checked_at": {"type": "string", "format": "date"}
+  }
+}
