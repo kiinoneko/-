@@ -59,6 +59,12 @@ def check_row(checker, row, label):
         raise ValueError(f"{label} {error.json_path}: {error.message}")
 
 
+def citations(row):
+    yield row["source_id"]
+    for ref in row.get("references", []):
+        yield ref["source_id"]
+
+
 def check_periods(records):
     # A common rule shares its key with every company. Distinct companies may
     # publish different local values if no common rule covers the same dates.
@@ -74,7 +80,12 @@ def check_periods(records):
         end = row["valid_to"] or "9999-12-31"
         if end < start:
             raise ValueError(f'{row["record_id"]}: 適用期間が逆転しています')
-        groups[key].append((start, end, row["operator_id"], row["record_id"]))
+        entry = (start, end, row["operator_id"], row["record_id"])
+        groups[key].append(entry)
+        # Station numbers and positions are unique within a route, across stations.
+        if row["kind"] == "station" and row["attribute"] in ("sequence", "station_number"):
+            slot = ("route_slot", row["conditions"]["route_id"], row["attribute"], row["value"])
+            groups[slot].append(entry)
 
     for intervals in groups.values():
         last = {}
@@ -140,15 +151,28 @@ class Catalog:
         owner = row["operator_id"]
         if owner not in self.owners or (owner == "common" and row["kind"] != "rule"):
             raise ValueError(f"{rid}: 部門または共通制度の種別が不正です")
-        src = self.sources.get(row["source_id"])
-        if not src or src["operator_id"] != owner:
-            raise ValueError(f"{rid}: 出典が未登録または担当部門が不一致です")
-        if row["checked_at"] > src["checked_at"] or not (
-                row["checked_at"] <= row["updated_at"] <= self.today):
-            raise ValueError(f"{rid}: 出典確認日・事実確認日・更新日の順序が不正です")
-        if row["status"] == "verified" and (
-                src["type"] != "official" or src["role"] != "evidence"):
-            raise ValueError(f"{rid}: 確認済みには公式の根拠資料が必要です")
+        if row["kind"] == "fare":
+            cond = row["conditions"]
+            if row["subject_id"] != cond["from"] or cond["from"] == cond["to"]:
+                raise ValueError(f"{rid}: 発駅・着駅と対象IDが不整合です")
+        basis = row.get("period_basis")
+        if basis == "observation" and (not row["valid_from"] or row["valid_from"] != row["valid_to"]):
+            raise ValueError(f"{rid}: 観測は対象の1日だけに限定してください")
+        if basis == "unknown" and (row["valid_from"] or row["valid_to"] or row["status"] != "provisional"):
+            raise ValueError(f"{rid}: 期間不明は日付未指定の未検証情報に限ります")
+        if basis in ("edition", "effective") and not row["valid_from"]:
+            raise ValueError(f"{rid}: 版または施行の基準日が必要です")
+        if not row["checked_at"] <= row["updated_at"] <= self.today:
+            raise ValueError(f"{rid}: 事実確認日・更新日の順序が不正です")
+        for sid in citations(row):
+            src = self.sources.get(sid)
+            if not src or src["operator_id"] != owner:
+                raise ValueError(f"{rid}: 出典 {sid} が未登録または担当部門が不一致です")
+            if row["checked_at"] > src["checked_at"]:
+                raise ValueError(f"{rid}: 出典 {sid} を再確認してください")
+            if row["status"] == "verified" and (
+                    src["type"] != "official" or src["role"] != "evidence"):
+                raise ValueError(f"{rid}: 確認済みには公式の根拠資料が必要です ({sid})")
 
     def register(self, row, write=False):
         """Validate a single addition. Only replace its destination after all checks."""
@@ -174,20 +198,26 @@ class Catalog:
         return {"written": write, "record_id": row["record_id"],
                 "path": path.relative_to(self.root).as_posix()}
 
-    def query(self, operator_id, on, subject_id=None):
+    def query(self, operator_id, on, subject_id=None, *, kind=None, calendar=None):
         if operator_id == "common" or operator_id not in self.owners:
             raise ValueError(f"未登録の事業者: {operator_id}")
         if date.fromisoformat(on).isoformat() != on:
             raise ValueError("対象日は YYYY-MM-DD で指定してください")
+        if calendar and kind != "timetable":
+            raise ValueError("--calendar は --kind timetable と併用してください")
         rows = [
             row for row in self.records.values()
             if row["status"] == "verified" and row["operator_id"] in ("common", operator_id)
             and row["valid_from"] <= on <= (row["valid_to"] or "9999-12-31")
             and (subject_id is None or row["subject_id"] == subject_id)
+            and (kind is None or row["kind"] == kind)
+            and (calendar is None or row["conditions"].get("calendar") == calendar)
         ]
-        ids = sorted({row["source_id"] for row in rows})
+        ids = sorted({sid for row in rows for sid in citations(row)})
         return {
             "schema_version": 1, "operator_id": operator_id, "on": on,
+            **({"kind": kind} if kind else {}),
+            **({"calendar": calendar} if calendar else {}),
             "subject_id": subject_id, "status": "matched" if rows else "no_data",
             "records": sorted(rows, key=lambda r: r["record_id"]),
             "sources": [self.sources[sid] for sid in ids],

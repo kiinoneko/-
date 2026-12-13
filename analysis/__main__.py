@@ -7,6 +7,7 @@ from pathlib import Path
 from jsonschema.exceptions import SchemaError
 
 from .catalog import Catalog, STATES, read_json
+from .fares import compare
 
 
 def main():
@@ -20,6 +21,15 @@ def main():
     query.add_argument("--operator", required=True)
     query.add_argument("--on", required=True)
     query.add_argument("--subject")
+    query.add_argument("--kind", choices=["rule", "route", "station", "transfer", "timetable", "fare"])
+    query.add_argument("--calendar", choices=["weekday", "weekend_holiday"])
+    fares = commands.add_parser("compare", help="大人片道の登録額で通しと各駅分割を比較")
+    fares.add_argument("--operator", required=True)
+    fares.add_argument("--on", required=True)
+    fares.add_argument("--from", dest="origin", required=True)
+    fares.add_argument("--to", dest="destination", required=True)
+    fares.add_argument("--split", action="append", default=[], help="分割候補1駅。複数回指定可")
+    fares.add_argument("--ticket", choices=["paper", "ic"], default="paper")
     args = cli.parse_args()
     try:
         catalog = Catalog()
@@ -29,8 +39,12 @@ def main():
             result = {"status": "ok", "sources": len(catalog.sources), **counts}
         elif args.command == "register":
             result = catalog.register(read_json(args.file), args.write)
+        elif args.command == "compare":
+            result = compare(catalog, args.operator, args.on, args.origin, args.destination,
+                             args.split, args.ticket)
         else:
-            result = catalog.query(args.operator, args.on, args.subject)
+            result = catalog.query(args.operator, args.on, args.subject,
+                                   kind=args.kind, calendar=args.calendar)
     except (ValueError, OSError, SchemaError) as exc:
         cli.exit(1, f"ERROR: {exc}\n")
     print(json.dumps(result, ensure_ascii=False, indent=2))

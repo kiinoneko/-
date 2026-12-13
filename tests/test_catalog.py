@@ -152,7 +152,7 @@ class CatalogTest(unittest.TestCase):
 
     def test_fare_and_time_types(self):
         catalog = Catalog(self.root)
-        fare = fact(kind="fare", attribute="amount_yen", value=100,
+        fare = fact(subject_id="jr:A", kind="fare", attribute="amount_yen", value=100,
                     conditions={"from": "jr:A", "to": "jr:B", "via": "jr:DEMO",
                                 "passenger": "adult", "ticket": "paper"})
         event = fact(kind="timetable", attribute="arrival", value="00:04",
@@ -176,3 +176,19 @@ class CatalogTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "変更"):
             catalog.register(fact(), write=True)
         self.assertEqual(read_json(path), [fact("DEMO-2")])
+
+    def test_fare_ambiguity_and_invalid_origin(self):
+        from analysis.fares import compare
+        catalog = Catalog(self.root)
+        cond = {"from": "jr:A", "to": "jr:B", "passenger": "adult",
+                "via": "jr:LINE-1", "ticket": "paper"}
+        row = fact(subject_id="jr:A", kind="fare", attribute="amount_yen",
+                   conditions=cond, value=200)
+        with self.assertRaisesRegex(ValueError, "発駅"):
+            catalog.register(dict(row, subject_id="jr:OTHER"))
+        catalog.register(row, write=True)
+        catalog.register(dict(row, record_id="DEMO-2", value=190,
+                              conditions=dict(cond, via="jr:LINE-2")), write=True)
+        result = compare(catalog, "jr-central", "2025-01-01", "jr:A", "jr:B")
+        self.assertEqual(result["through"]["status"], "ambiguous")
+        self.assertIsNone(result["through"]["amount_yen"])

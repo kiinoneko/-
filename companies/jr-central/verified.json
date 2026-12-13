@@ -1,1 +1,2390 @@
-[]
+[
+  {
+    "record_id": "JRC-ROUTE-000001",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "name",
+    "conditions": {},
+    "value": "武豊線",
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S021",
+        "locator": "p.1 下り 停車駅のご案内"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000002",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "origin_id",
+    "conditions": {},
+    "value": "jr:JRS-000001",
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S021",
+        "locator": "p.1 下り 停車駅のご案内"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000003",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "terminus_id",
+    "conditions": {},
+    "value": "jr:JRS-000010",
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S021",
+        "locator": "p.1 下り 停車駅のご案内"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000004",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "length_km",
+    "conditions": {},
+    "value": 19.3,
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S015",
+        "locator": "線区別営業キロ・在来線 武豊線"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000005",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "operator",
+    "conditions": {},
+    "value": "jr-central",
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S015",
+        "locator": "営業エリア冒頭・線区別営業キロ 武豊線行"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000006",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "track_layout",
+    "conditions": {},
+    "value": "single",
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ROUTE-000007",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "reported_station_count",
+    "conditions": {},
+    "value": 9,
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ROUTE-000008",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "electrification",
+    "conditions": {},
+    "value": "全線電化",
+    "status": "verified",
+    "source_id": "S013",
+    "locator": "項目1 電化開業日・項目2 電化区間",
+    "valid_from": "2015-03-01",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S012",
+        "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1・電圧欄"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000009",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "fare_class",
+    "conditions": {},
+    "value": "local",
+    "status": "verified",
+    "source_id": "S022",
+    "locator": "別表第1号 p.1 地方交通線・武豊線行",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S010",
+        "locator": "p.1 第3条(1)の4"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000010",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "category",
+    "conditions": {},
+    "value": "在来線",
+    "status": "verified",
+    "source_id": "S015",
+    "locator": "線区別営業キロ・在来線 武豊線",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ROUTE-000011",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "station_count",
+    "conditions": {},
+    "value": 10,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内 大府～武豊の停車点を両端込みで集計",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S012",
+        "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ROUTE-000012",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-002",
+    "attribute": "name",
+    "conditions": {},
+    "value": "東海道本線",
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・熱海～米原",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "name",
+    "conditions": {},
+    "value": "大府",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 大府",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 1,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 大府",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE00",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・大府",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "jr:JRC-002",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・大府のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "有人窓口あり",
+    "status": "verified",
+    "source_id": "S018",
+    "locator": "駅名検索「大府」東海道本線・武豊線",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-HOURS",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "ticket_office_hours",
+    "conditions": {},
+    "value": "05:30–22:00",
+    "status": "verified",
+    "source_id": "S018",
+    "locator": "駅名検索「大府」きっぷうりば・閉鎖時間欄",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 0.0,
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1 大府起点の両端",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000002-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000002",
+    "attribute": "name",
+    "conditions": {},
+    "value": "尾張森岡",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 尾張森岡",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000002-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000002",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 2,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 尾張森岡",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000002-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000002",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE01",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・尾張森岡",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000002-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000002",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・尾張森岡のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000002-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000002",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・尾張森岡、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000003-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000003",
+    "attribute": "name",
+    "conditions": {},
+    "value": "緒川",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 緒川",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000003-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000003",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 3,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 緒川",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000003-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000003",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE02",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・緒川",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000003-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000003",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・緒川のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000003-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000003",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・緒川、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000004-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000004",
+    "attribute": "name",
+    "conditions": {},
+    "value": "石浜",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 石浜",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000004-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000004",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 4,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 石浜",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000004-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000004",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE03",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・石浜",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000004-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000004",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・石浜のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000004-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000004",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・石浜、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000005-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000005",
+    "attribute": "name",
+    "conditions": {},
+    "value": "東浦",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 東浦",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000005-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000005",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 5,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 東浦",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000005-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000005",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE04",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・東浦",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000005-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000005",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・東浦のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000005-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000005",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・東浦、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000006-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000006",
+    "attribute": "name",
+    "conditions": {},
+    "value": "亀崎",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 亀崎",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000006-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000006",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 6,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 亀崎",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000006-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000006",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE05",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・亀崎",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000006-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000006",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・亀崎のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000006-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000006",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・亀崎、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000007-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000007",
+    "attribute": "name",
+    "conditions": {},
+    "value": "乙川",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 乙川",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000007-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000007",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 7,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 乙川",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000007-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000007",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE06",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・乙川",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000007-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000007",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・乙川のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000007-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000007",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・乙川、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000008-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000008",
+    "attribute": "name",
+    "conditions": {},
+    "value": "半田",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 半田",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000008-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000008",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 8,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 半田",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000008-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000008",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE07",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・半田",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000008-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000008",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・半田のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000008-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000008",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "日中は係員対応、その他は遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・半田、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000008-HOURS",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000008",
+    "attribute": "ticket_office_hours",
+    "conditions": {},
+    "value": "07:45–19:00（11:00–13:50、16:00–17:00閉鎖）",
+    "status": "verified",
+    "source_id": "S018",
+    "locator": "駅名検索「半田」きっぷうりば・閉鎖時間欄",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000009-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000009",
+    "attribute": "name",
+    "conditions": {},
+    "value": "東成岩",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 東成岩",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000009-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000009",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 9,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 東成岩",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000009-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000009",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE08",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・東成岩",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000009-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000009",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・東成岩のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000009-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000009",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・東成岩、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000010-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "name",
+    "conditions": {},
+    "value": "武豊",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 武豊",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000010-ORDER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "sequence",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 10,
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 停車駅のご案内・下り 大府起点 武豊",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000010-CODE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "CE09",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 CE武豊線・大府分岐部・武豊",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000010-LINK",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "connecting_route",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": "none",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 武豊線・武豊のJR旅客線接続表示（徒歩・貨物線除外）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000010-STAFF",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "sales_service",
+    "conditions": {},
+    "value": "通常は係員不在・遠隔対応",
+    "status": "verified",
+    "source_id": "S016",
+    "locator": "導入駅 武豊線・武豊、末尾の係員配置例外",
+    "valid_from": "2026-11-20",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S017",
+        "locator": "回答・導入駅の通常の対応"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-ST-000010-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "line_origin_km",
+    "conditions": {
+      "route_id": "jr:JRC-001"
+    },
+    "value": 19.3,
+    "status": "verified",
+    "source_id": "S012",
+    "locator": "PDF p.41 ②a 線路及び駅の数・武豊線行、注1 大府起点の両端",
+    "valid_from": "2026-03-31",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000001-CA",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": "CA60",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 東海道本線 大府",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000073-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000073",
+    "attribute": "name",
+    "conditions": {},
+    "value": "熱田",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 停車駅のご案内・大府以北 熱田",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000073-CA",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000073",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": "CA65",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 東海道本線 熱田",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000074-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "name",
+    "conditions": {},
+    "value": "金山",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 停車駅のご案内・大府以北 金山",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000074-CA",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": "CA66",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 東海道本線 金山",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000076-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000076",
+    "attribute": "name",
+    "conditions": {},
+    "value": "名古屋",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 停車駅のご案内・大府以北 名古屋",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-ST-000076-CA",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000076",
+    "attribute": "station_number",
+    "conditions": {
+      "route_id": "jr:JRC-002"
+    },
+    "value": "CA68",
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 東海道本線 名古屋",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-ROUND",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-ROUND",
+    "attribute": "rounding",
+    "conditions": {},
+    "value": "営業キロ・運賃計算キロ等の1km未満の端数は切上げ。",
+    "status": "verified",
+    "source_id": "S010",
+    "locator": "p.3 第8条",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-CONVERT",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-CONVERT",
+    "attribute": "conversion",
+    "conditions": {},
+    "value": "本州の幹線と地方交通線の連続乗車では幹線営業キロに地方交通線の賃率換算キロを加える。賃率比とその積は順に小数第1位まで四捨五入。",
+    "status": "verified",
+    "source_id": "S023",
+    "locator": "pp.1–2 第14条の2第1・2項",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-PATH",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-PATH",
+    "attribute": "basis",
+    "conditions": {},
+    "value": "原則は実乗経路と発着順。特定区間等の別規定を先に点検する。",
+    "status": "verified",
+    "source_id": "S024",
+    "locator": "pp.1–2 第67～69条",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-LOCAL",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-LOCAL",
+    "attribute": "local_16_20_yen",
+    "conditions": {
+      "passenger": "adult",
+      "route_id": "jr:JRC-001"
+    },
+    "value": 330,
+    "status": "verified",
+    "source_id": "S011",
+    "locator": "p.5 第77条の6第3項 16～20km行",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-MIXED",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-MIXED",
+    "attribute": "basis",
+    "conditions": {},
+    "value": "武豊線と東海道本線の連続乗車で営業キロ10km超は運賃計算キロに幹線の規定を適用。営業キロ10km以下では営業キロを使用。",
+    "status": "verified",
+    "source_id": "S011",
+    "locator": "pp.9–11 第81条・第84条第3号注",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S023",
+        "locator": "pp.1–2 第14条の2"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-RULE-TRUNK",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-TRUNK",
+    "attribute": "band",
+    "conditions": {},
+    "value": "本州の対象区間11～50kmは5km帯の中央キロを適用。税抜額を10円単位で切上げ、税額を10円単位に四捨五入し加算。",
+    "status": "verified",
+    "source_id": "S011",
+    "locator": "p.1 第77条第1項・第2項第1号",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-SPECIAL",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-SPECIAL",
+    "attribute": "base_yen",
+    "conditions": {
+      "from": "jr:JRS-000074",
+      "to": "jr:JRS-000076",
+      "passenger": "adult"
+    },
+    "value": 170,
+    "status": "verified",
+    "source_id": "S026",
+    "locator": "p.3 別表第2号イの7 金山・名古屋行",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S011",
+        "locator": "p.8 第79条"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-RULE-ACCESS",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-ACCESS",
+    "attribute": "charge_yen",
+    "conditions": {
+      "passenger": "adult",
+      "ticket": "ordinary",
+      "area": "nagoya",
+      "unit": "one_way"
+    },
+    "value": 10,
+    "status": "verified",
+    "source_id": "S025",
+    "locator": "p.1 第140条第1項第2号・第2項第1号",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S024",
+        "locator": "p.1 第66条"
+      },
+      {
+        "source_id": "S035",
+        "locator": "pp.1–5 個別区間表との照合。実証8組の掲載なし"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-RULE-ACCESS-LIMIT",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-ACCESS-LIMIT",
+    "attribute": "scope",
+    "conditions": {
+      "period": "purchase"
+    },
+    "value": "対象エリア内の相互発着かつ対象区間のみ経由。名古屋エリアは2024年4月1日購入分から。一部区間では外方駅との逆転を避ける運賃調整がある。",
+    "status": "verified",
+    "source_id": "S044",
+    "locator": "収受対象エリア・名古屋エリア普通運賃・運賃の調整を実施する区間",
+    "valid_from": "2024-04-01",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S035",
+        "locator": "pp.1–5 普通運賃調整表"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-RULE-PAPER",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-PAPER",
+    "attribute": "scope",
+    "conditions": {},
+    "value": "紙の普通乗車券は原則、券面どおり1回使用。営業キロ100km以下は有効1日で原則途中下車不可。接続上の理由で会社が指定する駅は例外。",
+    "status": "verified",
+    "source_id": "S027",
+    "locator": "pp.1–2 第154条・第156条第1号ただし書",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S029",
+        "locator": "p.1 第147条第1項"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-RULE-SPLIT",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-SPLIT",
+    "attribute": "sale",
+    "conditions": {},
+    "value": "駅での発売はその駅発が原則。他駅発の発売は例外。分割点で出場し、次の区間の券を購入して入場する比較に限定。",
+    "status": "verified",
+    "source_id": "S028",
+    "locator": "pp.1–2 第19条・第20条第1項",
+    "valid_from": "2026-10-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S029",
+        "locator": "p.1 第147条第1項"
+      },
+      {
+        "source_id": "S027",
+        "locator": "p.2 第156条第1号"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-RULE-TOICA",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-TOICA",
+    "attribute": "settlement",
+    "conditions": {},
+    "value": "同じTOICAで入出場し、出場時に残額から普通旅客運賃を精算。規定範囲の最も低廉な運賃計算経路を使用し、第20条第3項の例外あり。改札内乗換では精算を分けない。",
+    "status": "verified",
+    "source_id": "S030",
+    "locator": "pp.5,9–10 第8条第1項・第20条・第22条",
+    "valid_from": "2026-04-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S031",
+        "locator": "複数の経由がある区間の運賃計算"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-RULE-TOICA-COMBINE",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-TOICA-COMBINE",
+    "attribute": "combination",
+    "conditions": {},
+    "value": "1乗車にTOICAを2枚同時使用できない。他券との併用は第8条第2・3項の取扱いを除き不可。",
+    "status": "verified",
+    "source_id": "S030",
+    "locator": "pp.5–6 第8条・第10条第1項と第5項",
+    "valid_from": "2026-04-01",
+    "valid_to": null,
+    "period_basis": "edition",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-18-WINTER",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-18-WINTER",
+    "attribute": "eligibility",
+    "conditions": {},
+    "value": "2026年度冬季は1枚1人、開始日から連続3日または5日。武豊線の普通・区間快速の普通車自由席で乗降可。自動改札対応。特急・急行等は原則対象外。",
+    "status": "verified",
+    "source_id": "S032",
+    "locator": "pp.1,3 冬季・別紙1 利用条件と対象列車",
+    "valid_from": "2026-12-11",
+    "valid_to": "2027-01-11",
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-18-LAST",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-18-LAST",
+    "attribute": "last_service",
+    "conditions": {},
+    "value": "有効最終日は通常ダイヤの最終列車まで。終夜運転による延長はない。",
+    "status": "verified",
+    "source_id": "S032",
+    "locator": "p.3 別紙1 最終日の取扱い(5)",
+    "valid_from": "2026-12-11",
+    "valid_to": "2027-01-11",
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-18-SALE-3",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-18-SALE-3",
+    "attribute": "price_yen",
+    "conditions": {
+      "days": "3",
+      "period": "sale"
+    },
+    "value": 10000,
+    "status": "verified",
+    "source_id": "S032",
+    "locator": "p.1 冬季 発売期間・価格 3日間用",
+    "valid_from": "2026-11-27",
+    "valid_to": "2027-01-09",
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-RULE-18-SALE-5",
+    "operator_id": "jr-central",
+    "kind": "rule",
+    "subject_id": "jr:RULE-18-SALE-5",
+    "attribute": "price_yen",
+    "conditions": {
+      "days": "5",
+      "period": "sale"
+    },
+    "value": 12050,
+    "status": "verified",
+    "source_id": "S032",
+    "locator": "p.1 冬季 発売期間・価格 5日間用",
+    "valid_from": "2026-11-27",
+    "valid_to": "2027-01-07",
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-DIA-001",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "timetable_revision",
+    "conditions": {},
+    "value": "2026-03-14",
+    "status": "verified",
+    "source_id": "S019",
+    "locator": "p.1 改正実施日・在来線5 武豊線",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13"
+  },
+  {
+    "record_id": "JRC-TIME-UP-FIRST-1",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "up",
+      "to": "jr:JRS-000001",
+      "calendar": "weekday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-UP-FIRST",
+      "role": "first"
+    },
+    "value": "05:24",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 平日 5時台 普通 大府行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-UP-LAST-1",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "up",
+      "to": "jr:JRS-000001",
+      "calendar": "weekday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-UP-LAST",
+      "role": "last"
+    },
+    "value": "22:59",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 平日 22時台 普通 大府行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-DOWN-FIRST-1",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "down",
+      "to": "jr:JRS-000010",
+      "calendar": "weekday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-DOWN-FIRST",
+      "role": "first"
+    },
+    "value": "05:57",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 平日 5時台 普通 武豊行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-DOWN-LAST-1",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "down",
+      "to": "jr:JRS-000010",
+      "calendar": "weekday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-DOWN-LAST",
+      "role": "last"
+    },
+    "value": "23:47",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 平日 23時台 普通 武豊行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-UP-FIRST-NAGOYA-DIRECT-1",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "up",
+      "to": "jr:JRS-000076",
+      "calendar": "weekday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-UP-FIRST-NAGOYA-DIRECT",
+      "role": "first_nagoya_direct"
+    },
+    "value": "06:23",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 平日 6時台 区間快速 名古屋行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-UP-FIRST-2",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "up",
+      "to": "jr:JRS-000001",
+      "calendar": "weekend_holiday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-UP-FIRST",
+      "role": "first"
+    },
+    "value": "05:24",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 土曜・休日 5時台 普通 大府行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-UP-LAST-2",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "up",
+      "to": "jr:JRS-000001",
+      "calendar": "weekend_holiday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-UP-LAST",
+      "role": "last"
+    },
+    "value": "22:59",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 土曜・休日 22時台 普通 大府行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-DOWN-FIRST-2",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "down",
+      "to": "jr:JRS-000010",
+      "calendar": "weekend_holiday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-DOWN-FIRST",
+      "role": "first"
+    },
+    "value": "05:57",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 土曜・休日 5時台 普通 武豊行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-DOWN-LAST-2",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "down",
+      "to": "jr:JRS-000010",
+      "calendar": "weekend_holiday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-DOWN-LAST",
+      "role": "last"
+    },
+    "value": "23:47",
+    "status": "verified",
+    "source_id": "S021",
+    "locator": "p.1 土曜・休日 23時台 普通 武豊行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TIME-UP-FIRST-NAGOYA-DIRECT-2",
+    "operator_id": "jr-central",
+    "kind": "timetable",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "departure",
+    "conditions": {
+      "route_id": "jr:JRC-001",
+      "direction": "up",
+      "to": "jr:JRS-000076",
+      "calendar": "weekend_holiday",
+      "day_offset": "0",
+      "service_id": "jr:JRC-001-UP-FIRST-NAGOYA-DIRECT",
+      "role": "first_nagoya_direct"
+    },
+    "value": "06:39",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 土曜・休日 6時台 区間快速 名古屋行",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S019",
+        "locator": "p.1 2026年3月14日改正"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-DIA-002",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-001",
+    "attribute": "through_route",
+    "conditions": {},
+    "value": "jr:JRC-002",
+    "status": "verified",
+    "source_id": "S020",
+    "locator": "p.1 名古屋行区間快速と岐阜行普通・停車駅のご案内",
+    "valid_from": "2026-03-14",
+    "valid_to": null,
+    "period_basis": "effective",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S033",
+        "locator": "武豊→名古屋 21:54出発 第1経路 大府で直通運転の表示"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-010-001-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000010",
+      "to": "jr:JRS-000001",
+      "via": "jr:JRC-001",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 340,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "武豊→大府 2026-12-13 10:00出発指定 第1経路 10:25発→10:54着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S011",
+        "locator": "p.5 第77条の6第3項"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-010-076-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000010",
+      "to": "jr:JRS-000076",
+      "via": "jr:JRC-001>jr:JRC-002",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 780,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "武豊→名古屋 2026-12-13 10:00出発指定 第1経路 10:25発→11:16着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S011",
+        "locator": "pp.1,9 第77条・第81条"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-009-076-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000009",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000009",
+      "to": "jr:JRS-000076",
+      "via": "jr:JRC-001>jr:JRC-002",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 690,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "東成岩→名古屋 2026-12-13 10:00出発指定 第1経路 10:28発→11:16着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S011",
+        "locator": "pp.1,9 第77条・第81条"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-010-073-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000010",
+      "to": "jr:JRS-000073",
+      "via": "jr:JRC-001>jr:JRC-002",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 690,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "武豊→熱田 2026-12-13 10:00出発指定 第1経路 10:25発→11:16着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S011",
+        "locator": "pp.1,9 第77条・第81条"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-010-074-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000010",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000010",
+      "to": "jr:JRS-000074",
+      "via": "jr:JRC-001>jr:JRC-002",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 690,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "武豊→金山（愛知） 2026-12-13 10:00出発指定 第1経路 10:25発→11:11着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S011",
+        "locator": "pp.1,9 第77条・第81条"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-073-076-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000073",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000073",
+      "to": "jr:JRS-000076",
+      "via": "jr:JRC-002",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 200,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "熱田→名古屋 2026-12-13 10:00出発指定 第1経路 10:02発→10:11着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S011",
+        "locator": "p.10 第84条第1号ロ"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-074-076-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000074",
+      "to": "jr:JRS-000076",
+      "via": "jr:JRC-002",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 180,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "金山（愛知）→名古屋 2026-12-13 10:02出発指定 第1経路 10:05発→10:11着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S026",
+        "locator": "p.3 別表第2号イの7 金山・名古屋行"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-FARE-001-076-P",
+    "operator_id": "jr-central",
+    "kind": "fare",
+    "subject_id": "jr:JRS-000001",
+    "attribute": "amount_yen",
+    "conditions": {
+      "from": "jr:JRS-000001",
+      "to": "jr:JRS-000076",
+      "via": "jr:JRC-002",
+      "passenger": "adult",
+      "ticket": "paper"
+    },
+    "value": 340,
+    "status": "verified",
+    "source_id": "S033",
+    "locator": "大府→名古屋 2026-12-13 10:00出発指定 第1経路 10:01発→10:26着 乗車券欄（料金込み）",
+    "valid_from": "2026-12-13",
+    "valid_to": "2026-12-13",
+    "period_basis": "observation",
+    "checked_at": "2026-12-13",
+    "updated_at": "2026-12-13",
+    "references": [
+      {
+        "source_id": "S025",
+        "locator": "p.1 第140条 名古屋地区・片道10円"
+      },
+      {
+        "source_id": "S011",
+        "locator": "p.1 第77条"
+      }
+    ]
+  }
+]

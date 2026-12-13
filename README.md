@@ -2,7 +2,15 @@
 
 上位の生成AIや人から、対象事業者・利用日・調査条件を受け取り、交通情報とその根拠を返す。情報を集め、適用期間と出典を検証し、改定前の情報も追跡できるように保つ。
 
-最初の担当は [JR東海](companies/jr-central/README.md)。JR各社を同じリポジトリに追加し、私鉄・バス・船舶・航空との接続には名前空間付きIDを使う。初期版の収録状況は [引継書](HANDOVER.md) に記す。
+最初の担当は [JR東海](companies/jr-central/README.md)。JR各社を同じリポジトリに追加し、私鉄・バス・船舶・航空との接続には名前空間付きIDを使う。[標準業務手順](OPERATIONS.md) と [引継書](HANDOVER.md) から再開できる。
+
+## [武豊線の実証結果](companies/jr-central/taketoyo.md)
+
+全10駅を登録し、武豊・大府の始発と終電、普通運賃、直通運転、青春18きっぷの冬季条件を確認した。2026年12月13日の武豊→名古屋は大人普通紙券で通し780円、大府で別々に購入すると680円。各駅のキロ程とIC優先表示の未照合分は通常の照会に含めない。
+
+```sh
+python3 -m analysis compare --operator jr-central --on 2026-12-13 --from jr:JRS-000010 --to jr:JRS-000076 --split jr:JRS-000001 --split jr:JRS-000073 --split jr:JRS-000074
+```
 
 ## 使い始める
 
@@ -18,11 +26,11 @@ python3 -m unittest discover -s tests -v
 
 | 目的 | コマンド |
 | --- | --- |
-| 武豊線の登録例を保存せず検査 | `python3 -m analysis register tests/examples/route.json` |
-| 自分で用意した1件を保存 | `python3 -m analysis register candidate.json --write` |
+| 練習用IDの登録例を保存せず検査 | `python3 -m analysis register tests/examples/route.json` |
+| 自分で用意した1件を保存 | `python3 -m analysis register ../candidate.json --write` |
 | JR東海と共通制度を日付で照会 | `python3 -m analysis query --operator jr-central --on 2026-12-13` |
 
-照会結果はJSON。`no_data` は対象日に当てはまる確認済みの登録が0件という意味。運休や運賃0円とは判断できない。現段階の機能は台帳の検査、追加、条件抽出まで。経路探索や運賃計算は未実装。
+照会結果はJSON。`no_data` は対象日に当てはまる確認済みの登録が0件という意味。運休や運賃0円とは判断できない。登録額の比較に対応。経路探索と距離からの運賃自動計算は未実装。
 
 ## 作業の入口
 
