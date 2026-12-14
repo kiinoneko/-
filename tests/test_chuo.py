@@ -23,3 +23,9 @@ class ChuoTest(TestCase):
   self.assertTrue(result['fare_review_required'])
   self.assertEqual(trace(*args,[st(1),st(69)])['status'],'no_data')
   with self.assertRaises(ValueError):trace(*args,[st(76)])
+ def test_phase2_kozoji_and_external_links(self):
+  result=trace(self.cat,'jr-central',DAY,st(74),st(120),[CF])
+  self.assertEqual([s['name'] for s in result['stations']], '金山 鶴舞 千種 大曽根 新守山 勝川 春日井 神領 高蔵寺'.split())
+  self.assertEqual(self.cat.records['JRC-CF-120-JOINT']['source_id'],'S051')
+  self.assertEqual(self.cat.records['JRC-CF-117-WALK']['value'],500)
+  self.assertEqual(trace(self.cat,'jr-central',DAY,st(76),'aikan:okazaki',[CF,'aikan:main'])['status'],'no_data')
