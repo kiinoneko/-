@@ -1,0 +1,25 @@
+"""Central Line phased registration and explicit junction selection."""
+from unittest import TestCase
+from analysis.catalog import Catalog
+from analysis.routes import trace
+CF, CA, CE = 'jr:JRC-CHUO', 'jr:JRC-002', 'jr:JRC-001'
+DAY='2026-12-14'
+def st(i):return f'jr:JRS-{i:06}'
+class ChuoTest(TestCase):
+ @classmethod
+ def setUpClass(cls):cls.cat=Catalog()
+ def test_phase1_existing_identifiers(self):
+  result=trace(self.cat,'jr-central',DAY,st(76),st(74),[CF])
+  self.assertEqual([s['station_id'] for s in result['stations']],[st(76),st(74)])
+  for i in [76,74]:
+   names=[r for r in self.cat.query('jr-central',DAY,st(i))['records'] if r['attribute']=='name']
+   self.assertEqual(len(names),1)
+ def test_ambiguous_or_explicit_junction(self):
+  args=self.cat,'jr-central',DAY,st(10),st(74),[CE,CA,CF]
+  self.assertEqual(trace(*args)['status'],'ambiguous')
+  result=trace(*args,[st(1),st(76)])
+  self.assertEqual(result['status'],'matched')
+  self.assertEqual(result['repeated_stations'],[st(74)])
+  self.assertTrue(result['fare_review_required'])
+  self.assertEqual(trace(*args,[st(1),st(69)])['status'],'no_data')
+  with self.assertRaises(ValueError):trace(*args,[st(76)])

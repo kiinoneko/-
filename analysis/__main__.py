@@ -37,6 +37,7 @@ def main():
     path.add_argument("--from", dest="origin", required=True)
     path.add_argument("--to", dest="destination", required=True)
     path.add_argument("--via", action="append", required=True, help="路線ID。乗車順に指定")
+    path.add_argument("--junction", action="append", help="各路線間の接続駅。乗車順に全接続を指定")
     args = cli.parse_args()
     try:
         catalog = Catalog()
@@ -47,7 +48,7 @@ def main():
         elif args.command == "register":
             result = catalog.register(read_json(args.file), args.write)
         elif args.command == "trace":
-            result = trace(catalog, args.operator, args.on, args.origin, args.destination, args.via)
+            result = trace(catalog, args.operator, args.on, args.origin, args.destination, args.via, args.junction)
         elif args.command == "compare":
             result = compare(catalog, args.operator, args.on, args.origin, args.destination,
                              args.split, args.ticket)
