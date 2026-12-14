@@ -45,3 +45,10 @@ class ChuoTest(TestCase):
   self.assertEqual(self.cat.records['JRC-CF-130-STATION-NUMBER']['value'],'CF19')
   self.assertEqual(self.cat.records['JRC-CF-IC-AREA']['conditions']['to'],st(130))
   self.assertIs(self.cat.records['JRC-CF-IC-NORTH']['value'],False)
+ def test_phase5_kiso_and_numbering_limit(self):
+  result=trace(self.cat,'jr-central',DAY,st(130),st(141),[CF])
+  self.assertEqual([s['name'] for s in result['stations']], '中津川 落合川 坂下 田立 南木曽 十二兼 野尻 大桑 須原 倉本 上松 木曽福島'.split())
+  self.assertEqual(self.cat.records['JRC-CF-131-NUMBERING-STATUS']['value'],'not_shown')
+  for day,expected in [('2026-12-24',False),('2026-12-25',True),('2027-01-05',True),('2027-01-06',False)]:
+   rows=self.cat.query('jr-central',day,'jr:RULE-SHINANO')['records']
+   self.assertEqual(any(r['attribute']=='seat_restriction' for r in rows),expected)
