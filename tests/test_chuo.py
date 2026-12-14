@@ -38,3 +38,10 @@ class ChuoTest(TestCase):
   self.assertFalse(result['repeated_stations'])
   area=self.cat.records['JRC-CF-BF-AREA']
   self.assertEqual(area['conditions']['to'],st(123))
+ def test_phase4_nakatsugawa_and_ic(self):
+  result=trace(self.cat,'jr-central',DAY,st(76),st(130),[CF])
+  self.assertEqual(len(result['stations']),20)
+  self.assertEqual(result['stations'][-1]['name'],'中津川')
+  self.assertEqual(self.cat.records['JRC-CF-130-STATION-NUMBER']['value'],'CF19')
+  self.assertEqual(self.cat.records['JRC-CF-IC-AREA']['conditions']['to'],st(130))
+  self.assertIs(self.cat.records['JRC-CF-IC-NORTH']['value'],False)
