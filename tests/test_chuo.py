@@ -29,3 +29,12 @@ class ChuoTest(TestCase):
   self.assertEqual(self.cat.records['JRC-CF-120-JOINT']['source_id'],'S051')
   self.assertEqual(self.cat.records['JRC-CF-117-WALK']['value'],500)
   self.assertEqual(trace(self.cat,'jr-central',DAY,st(76),'aikan:okazaki',[CF,'aikan:main'])['status'],'no_data')
+ def test_phase3_tajimi_boundary_and_kanayama_route(self):
+  result=trace(self.cat,'jr-central',DAY,st(76),st(123),[CF])
+  self.assertEqual(len(result['stations']),13)
+  self.assertEqual(result['stations'][-1]['name'],'多治見')
+  result=trace(self.cat,'jr-central',DAY,st(10),st(123),[CE,CA,CF],[st(1),st(74)])
+  self.assertEqual(result['junctions'],[st(1),st(74)])
+  self.assertFalse(result['repeated_stations'])
+  area=self.cat.records['JRC-CF-BF-AREA']
+  self.assertEqual(area['conditions']['to'],st(123))
