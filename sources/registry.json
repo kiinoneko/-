@@ -1384,5 +1384,16 @@
     "role": "evidence",
     "edition": "2026-10-01現在",
     "checked_at": "2026-12-14"
+  },
+  {
+    "source_id": "S127",
+    "operator_id": "jr-central",
+    "title": "塩尻駅の駅情報",
+    "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=774",
+    "edition": "2026-12-14掲載状態",
+    "publisher": "東日本旅客鉄道株式会社",
+    "type": "official",
+    "role": "evidence",
+    "checked_at": "2026-12-14"
   }
 ]

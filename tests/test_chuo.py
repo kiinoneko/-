@@ -52,3 +52,11 @@ class ChuoTest(TestCase):
   for day,expected in [('2026-12-24',False),('2026-12-25',True),('2027-01-05',True),('2027-01-06',False)]:
    rows=self.cat.query('jr-central',day,'jr:RULE-SHINANO')['records']
    self.assertEqual(any(r['attribute']=='seat_restriction' for r in rows),expected)
+ def test_phase6_all_stations_and_east_boundary(self):
+  result=trace(self.cat,'jr-central',DAY,st(76),st(150),[CF])
+  ids=[s['station_id'] for s in result['stations']]
+  self.assertEqual(ids,[st(76),st(74),*map(st,range(113,151))])
+  self.assertEqual(len(set(ids)),40)
+  self.assertEqual(self.cat.records['JRC-CF-150-BOUNDARY']['value'],'jr-east')
+  self.assertEqual(self.cat.records['JRC-CF-150-CO61']['conditions']['route_id'],'jr:JRE-CHUO')
+  self.assertEqual(trace(self.cat,'jr-central',DAY,st(76),'jr:JRE-MATSUMOTO',[CF,'jr:JRE-SHINONOI'])['status'],'no_data')
