@@ -6770,5 +6770,2385 @@
     "checked_at": "2026-12-14",
     "updated_at": "2026-12-14",
     "pending_reason": "二次資料の駅外徒歩目安。事業者の乗換標準時分、起終点と有効期間を未確認。"
+  },
+  {
+    "record_id": "JRC-CF-76-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000076",
+    "attribute": "line_origin_km",
+    "value": 396.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000076対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-76-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000076",
+    "attribute": "section_origin_km",
+    "value": 0.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000076対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-74-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "line_origin_km",
+    "value": 393.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000074対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-74-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "section_origin_km",
+    "value": 3.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000074対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-74-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000074",
+    "attribute": "previous_segment_km",
+    "value": 3.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000074対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-113-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000113",
+    "attribute": "line_origin_km",
+    "value": 391.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000113対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-113-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000113",
+    "attribute": "section_origin_km",
+    "value": 5.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000113対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-113-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000113",
+    "attribute": "previous_segment_km",
+    "value": 2.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000113対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-114-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000114",
+    "attribute": "line_origin_km",
+    "value": 389.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000114対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-114-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000114",
+    "attribute": "section_origin_km",
+    "value": 7.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000114対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-114-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000114",
+    "attribute": "previous_segment_km",
+    "value": 1.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000114対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-115-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000115",
+    "attribute": "line_origin_km",
+    "value": 387.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000115対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-115-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000115",
+    "attribute": "section_origin_km",
+    "value": 9.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000115対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-115-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000115",
+    "attribute": "previous_segment_km",
+    "value": 2.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000115対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-116-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000116",
+    "attribute": "line_origin_km",
+    "value": 384.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000116対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-116-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000116",
+    "attribute": "section_origin_km",
+    "value": 12.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000116対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-116-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000116",
+    "attribute": "previous_segment_km",
+    "value": 2.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000116対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-117-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000117",
+    "attribute": "line_origin_km",
+    "value": 381.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000117対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-117-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000117",
+    "attribute": "section_origin_km",
+    "value": 15.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000117対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-117-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000117",
+    "attribute": "previous_segment_km",
+    "value": 2.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000117対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-118-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000118",
+    "attribute": "line_origin_km",
+    "value": 378.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000118対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-118-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000118",
+    "attribute": "section_origin_km",
+    "value": 18.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000118対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-118-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000118",
+    "attribute": "previous_segment_km",
+    "value": 3.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000118対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-119-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000119",
+    "attribute": "line_origin_km",
+    "value": 376.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000119対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-119-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000119",
+    "attribute": "section_origin_km",
+    "value": 20.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000119対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-119-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000119",
+    "attribute": "previous_segment_km",
+    "value": 2.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000119対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-120-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000120",
+    "attribute": "line_origin_km",
+    "value": 372.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000120対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-120-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000120",
+    "attribute": "section_origin_km",
+    "value": 24.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000120対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-120-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000120",
+    "attribute": "previous_segment_km",
+    "value": 3.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000120対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-121-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000121",
+    "attribute": "line_origin_km",
+    "value": 368.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000121対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-121-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000121",
+    "attribute": "section_origin_km",
+    "value": 28.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000121対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-121-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000121",
+    "attribute": "previous_segment_km",
+    "value": 4.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000121対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-122-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000122",
+    "attribute": "line_origin_km",
+    "value": 365.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000122対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-122-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000122",
+    "attribute": "section_origin_km",
+    "value": 31.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000122対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-122-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000122",
+    "attribute": "previous_segment_km",
+    "value": 3.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000122対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-123-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "line_origin_km",
+    "value": 360.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000123対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-123-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "section_origin_km",
+    "value": 36.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000123対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-123-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "previous_segment_km",
+    "value": 4.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000123対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-124-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000124",
+    "attribute": "line_origin_km",
+    "value": 353.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000124対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-124-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000124",
+    "attribute": "section_origin_km",
+    "value": 43.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000124対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-124-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000124",
+    "attribute": "previous_segment_km",
+    "value": 7.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000124対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-125-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000125",
+    "attribute": "line_origin_km",
+    "value": 346.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000125対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-125-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000125",
+    "attribute": "section_origin_km",
+    "value": 50.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000125対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-125-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000125",
+    "attribute": "previous_segment_km",
+    "value": 6.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000125対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-126-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000126",
+    "attribute": "line_origin_km",
+    "value": 339.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000126対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-126-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000126",
+    "attribute": "section_origin_km",
+    "value": 57.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000126対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-126-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000126",
+    "attribute": "previous_segment_km",
+    "value": 7.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000126対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-127-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000127",
+    "attribute": "line_origin_km",
+    "value": 334.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000127対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-127-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000127",
+    "attribute": "section_origin_km",
+    "value": 62.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000127対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-127-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000127",
+    "attribute": "previous_segment_km",
+    "value": 5.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000127対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-128-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000128",
+    "attribute": "line_origin_km",
+    "value": 328.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000128対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-128-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000128",
+    "attribute": "section_origin_km",
+    "value": 68.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000128対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-128-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000128",
+    "attribute": "previous_segment_km",
+    "value": 5.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000128対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-129-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000129",
+    "attribute": "line_origin_km",
+    "value": 323.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000129対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-129-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000129",
+    "attribute": "section_origin_km",
+    "value": 73.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000129対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-129-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000129",
+    "attribute": "previous_segment_km",
+    "value": 5.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000129対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-130-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000130",
+    "attribute": "line_origin_km",
+    "value": 317.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000130対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-130-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000130",
+    "attribute": "section_origin_km",
+    "value": 79.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000130対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-130-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000130",
+    "attribute": "previous_segment_km",
+    "value": 6.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000130対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-131-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000131",
+    "attribute": "line_origin_km",
+    "value": 313.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000131対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-131-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000131",
+    "attribute": "section_origin_km",
+    "value": 83.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000131対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-131-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000131",
+    "attribute": "previous_segment_km",
+    "value": 3.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000131対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-132-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000132",
+    "attribute": "line_origin_km",
+    "value": 307.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000132対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-132-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000132",
+    "attribute": "section_origin_km",
+    "value": 89.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000132対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-132-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000132",
+    "attribute": "previous_segment_km",
+    "value": 6.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000132対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-133-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000133",
+    "attribute": "line_origin_km",
+    "value": 304.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000133対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-133-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000133",
+    "attribute": "section_origin_km",
+    "value": 92.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000133対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-133-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000133",
+    "attribute": "previous_segment_km",
+    "value": 2.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000133対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-134-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000134",
+    "attribute": "line_origin_km",
+    "value": 298.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000134対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-134-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000134",
+    "attribute": "section_origin_km",
+    "value": 98.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000134対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-134-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000134",
+    "attribute": "previous_segment_km",
+    "value": 6.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000134対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-135-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000135",
+    "attribute": "line_origin_km",
+    "value": 292.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000135対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-135-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000135",
+    "attribute": "section_origin_km",
+    "value": 104.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000135対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-135-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000135",
+    "attribute": "previous_segment_km",
+    "value": 5.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000135対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-136-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000136",
+    "attribute": "line_origin_km",
+    "value": 288.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000136対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-136-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000136",
+    "attribute": "section_origin_km",
+    "value": 108.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000136対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-136-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000136",
+    "attribute": "previous_segment_km",
+    "value": 3.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000136対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-137-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000137",
+    "attribute": "line_origin_km",
+    "value": 285.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000137対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-137-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000137",
+    "attribute": "section_origin_km",
+    "value": 111.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000137対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-137-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000137",
+    "attribute": "previous_segment_km",
+    "value": 3.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000137対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-138-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000138",
+    "attribute": "line_origin_km",
+    "value": 282.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000138対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-138-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000138",
+    "attribute": "section_origin_km",
+    "value": 114.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000138対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-138-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000138",
+    "attribute": "previous_segment_km",
+    "value": 3.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000138対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-139-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000139",
+    "attribute": "line_origin_km",
+    "value": 277.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000139対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-139-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000139",
+    "attribute": "section_origin_km",
+    "value": 119.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000139対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-139-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000139",
+    "attribute": "previous_segment_km",
+    "value": 4.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000139対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-140-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000140",
+    "attribute": "line_origin_km",
+    "value": 271.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000140対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-140-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000140",
+    "attribute": "section_origin_km",
+    "value": 125.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000140対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-140-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000140",
+    "attribute": "previous_segment_km",
+    "value": 6.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000140対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-141-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000141",
+    "attribute": "line_origin_km",
+    "value": 263.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000141対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-141-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000141",
+    "attribute": "section_origin_km",
+    "value": 133.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000141対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-141-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000141",
+    "attribute": "previous_segment_km",
+    "value": 7.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000141対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-142-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000142",
+    "attribute": "line_origin_km",
+    "value": 258.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000142対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-142-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000142",
+    "attribute": "section_origin_km",
+    "value": 138.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000142対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-142-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000142",
+    "attribute": "previous_segment_km",
+    "value": 5.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000142対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-143-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000143",
+    "attribute": "line_origin_km",
+    "value": 255.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000143対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-143-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000143",
+    "attribute": "section_origin_km",
+    "value": 141.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000143対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-143-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000143",
+    "attribute": "previous_segment_km",
+    "value": 2.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000143対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-144-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000144",
+    "attribute": "line_origin_km",
+    "value": 249.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000144対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-144-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000144",
+    "attribute": "section_origin_km",
+    "value": 147.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000144対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-144-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000144",
+    "attribute": "previous_segment_km",
+    "value": 5.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000144対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-145-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000145",
+    "attribute": "line_origin_km",
+    "value": 243.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000145対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-145-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000145",
+    "attribute": "section_origin_km",
+    "value": 153.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000145対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-145-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000145",
+    "attribute": "previous_segment_km",
+    "value": 6.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000145対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-146-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000146",
+    "attribute": "line_origin_km",
+    "value": 241.4,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000146対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-146-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000146",
+    "attribute": "section_origin_km",
+    "value": 155.5,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000146対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-146-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000146",
+    "attribute": "previous_segment_km",
+    "value": 1.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000146対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-147-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000147",
+    "attribute": "line_origin_km",
+    "value": 236.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000147対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-147-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000147",
+    "attribute": "section_origin_km",
+    "value": 160.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000147対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-147-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000147",
+    "attribute": "previous_segment_km",
+    "value": 5.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000147対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-148-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000148",
+    "attribute": "line_origin_km",
+    "value": 231.0,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000148対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-148-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000148",
+    "attribute": "section_origin_km",
+    "value": 165.9,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000148対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-148-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000148",
+    "attribute": "previous_segment_km",
+    "value": 5.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000148対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-149-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000149",
+    "attribute": "line_origin_km",
+    "value": 226.3,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000149対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-149-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000149",
+    "attribute": "section_origin_km",
+    "value": 170.6,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000149対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-149-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000149",
+    "attribute": "previous_segment_km",
+    "value": 4.7,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000149対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-150-LINE-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000150",
+    "attribute": "line_origin_km",
+    "value": 222.1,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000150対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-150-SECTION-ORIGIN-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000150",
+    "attribute": "section_origin_km",
+    "value": 174.8,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000150対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
+  },
+  {
+    "record_id": "JRC-CF-150-PREVIOUS-SEGMENT-KM",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000150",
+    "attribute": "previous_segment_km",
+    "value": 4.2,
+    "conditions": {
+      "route_id": "jr:JRC-CHUO"
+    },
+    "status": "provisional",
+    "source_id": "S128",
+    "locator": "中央本線の駅別距離表 jr:JRS-000150対応駅。東京起点。収録区間累計=名古屋396.9からの差、前駅間=隣接掲載値の差。",
+    "valid_from": null,
+    "valid_to": null,
+    "period_basis": "unknown",
+    "checked_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "pending_reason": "二次資料の値またはその十進差。適用版付きの公式駅別キロ程が未入手。算術的一致だけでは確認済みにしない。"
   }
 ]

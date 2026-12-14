@@ -128,7 +128,7 @@ class KansaiTest(TestCase):
         out = compare(self.cat, OP, DAY, station(76), station(108), [station(104)])
         self.assertEqual(out["splits"][0]["status"], "no_data")
         self.assertNotIn("savings_yen", out["splits"][0])
-        self.assertIsNone(compare(self.cat, OP, DAY, station(108), station(76))["through"]["amount_yen"])
+        self.assertIsNone(compare(self.cat, OP, DAY, station(108), station(98))["through"]["amount_yen"])
 
     def test_junctions_and_external_routes(self):
         links = {(r["subject_id"], r["value"]) for r in self.select("connecting_route")}
