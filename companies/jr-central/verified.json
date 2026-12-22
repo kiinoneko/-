@@ -26098,5 +26098,636 @@
         "locator": "p.2 高山線 猪谷〜富山"
       }
     ]
+  },
+  {
+    "record_id": "JRC-TTA-ROUTE-NAME",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-TAITA",
+    "attribute": "name",
+    "value": "太多線",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 太多線時刻表",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-ROUTE-OPERATOR",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-TAITA",
+    "attribute": "operator",
+    "value": "jr-central",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 JR東海発行 太多線時刻表",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-SEC-01",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-TAITA",
+    "attribute": "section_id",
+    "value": "jr:JRC-TAITA-S01",
+    "conditions": {
+      "from": "jr:JRS-000123",
+      "to": "jr:JRS-000157"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 多治見〜美濃太田（収録範囲）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-ROUTE-LENGTH-KM",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-TAITA",
+    "attribute": "length_km",
+    "value": 17.8,
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S015",
+    "locator": "線区別営業キロ 太多線",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-COUNT",
+    "operator_id": "jr-central",
+    "kind": "route",
+    "subject_id": "jr:JRC-TAITA",
+    "attribute": "station_count",
+    "value": 8,
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 多治見〜美濃太田の両端込み旅客駅数。統計上の所属駅数とは区別。",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-123-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "name",
+    "value": "多治見",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 多治見（多治見から第1駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-123-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "sequence",
+    "value": 1,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 多治見（多治見から第1駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-186-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000186",
+    "attribute": "name",
+    "value": "小泉",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 小泉（多治見から第2駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-186-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000186",
+    "attribute": "sequence",
+    "value": 2,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 小泉（多治見から第2駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-187-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000187",
+    "attribute": "name",
+    "value": "根本",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 根本（多治見から第3駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-187-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000187",
+    "attribute": "sequence",
+    "value": 3,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 根本（多治見から第3駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-188-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000188",
+    "attribute": "name",
+    "value": "姫",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 姫（多治見から第4駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-188-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000188",
+    "attribute": "sequence",
+    "value": 4,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 姫（多治見から第4駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-189-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000189",
+    "attribute": "name",
+    "value": "下切",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 下切（多治見から第5駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-189-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000189",
+    "attribute": "sequence",
+    "value": 5,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 下切（多治見から第5駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-190-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000190",
+    "attribute": "name",
+    "value": "可児",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 可児（多治見から第6駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-190-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000190",
+    "attribute": "sequence",
+    "value": 6,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 可児（多治見から第6駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-191-NAME",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000191",
+    "attribute": "name",
+    "value": "美濃川合",
+    "conditions": {},
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 美濃川合（多治見から第7駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-191-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000191",
+    "attribute": "sequence",
+    "value": 7,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 美濃川合（多治見から第7駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-157-SEQUENCE",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000157",
+    "attribute": "sequence",
+    "value": 8,
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 普通列車欄 美濃太田（多治見から第8駅）",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-123-LINK-OUT",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "connecting_route",
+    "value": "jr:JRC-CHUO",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA",
+      "to": "jr:JRC-CHUO"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 多治見",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "references": [
+      {
+        "source_id": "S014",
+        "locator": "p.1 太多線・中央本線の接続 多治見"
+      },
+      {
+        "source_id": "S130",
+        "locator": "PDF p.7 多治見駅の路線名欄（両路線併記）"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TTA-123-LINK-IN",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "connecting_route",
+    "value": "jr:JRC-TAITA",
+    "conditions": {
+      "route_id": "jr:JRC-CHUO",
+      "to": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 多治見",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "references": [
+      {
+        "source_id": "S014",
+        "locator": "p.1 太多線・中央本線の接続 多治見"
+      },
+      {
+        "source_id": "S130",
+        "locator": "PDF p.7 多治見駅の路線名欄（両路線併記）"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TTA-157-LINK-OUT",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000157",
+    "attribute": "connecting_route",
+    "value": "jr:JRC-TAKAYAMA",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA",
+      "to": "jr:JRC-TAKAYAMA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 美濃太田",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "references": [
+      {
+        "source_id": "S014",
+        "locator": "p.1 太多線・高山本線の接続 美濃太田"
+      },
+      {
+        "source_id": "S130",
+        "locator": "PDF p.6 美濃太田駅の路線名欄（両路線併記）"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TTA-157-LINK-IN",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000157",
+    "attribute": "connecting_route",
+    "value": "jr:JRC-TAITA",
+    "conditions": {
+      "route_id": "jr:JRC-TAKAYAMA",
+      "to": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S132",
+    "locator": "p.1 停車駅のご案内 美濃太田",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "references": [
+      {
+        "source_id": "S014",
+        "locator": "p.1 太多線・高山本線の接続 美濃太田"
+      },
+      {
+        "source_id": "S130",
+        "locator": "PDF p.6 美濃太田駅の路線名欄（両路線併記）"
+      }
+    ]
+  },
+  {
+    "record_id": "JRC-TTA-123-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000123",
+    "attribute": "station_number",
+    "value": "CI07",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI07",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-186-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000186",
+    "attribute": "station_number",
+    "value": "CI06",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI06",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-187-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000187",
+    "attribute": "station_number",
+    "value": "CI05",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI05",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-188-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000188",
+    "attribute": "station_number",
+    "value": "CI04",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI04",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-189-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000189",
+    "attribute": "station_number",
+    "value": "CI03",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI03",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-190-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000190",
+    "attribute": "station_number",
+    "value": "CI02",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI02",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-191-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000191",
+    "attribute": "station_number",
+    "value": "CI01",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI01",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
+  },
+  {
+    "record_id": "JRC-TTA-157-NUMBER",
+    "operator_id": "jr-central",
+    "kind": "station",
+    "subject_id": "jr:JRS-000157",
+    "attribute": "station_number",
+    "value": "CI00",
+    "conditions": {
+      "route_id": "jr:JRC-TAITA"
+    },
+    "status": "verified",
+    "source_id": "S014",
+    "locator": "p.1 太多線 駅番号 CI00",
+    "valid_from": "2026-12-22",
+    "valid_to": "2026-12-22",
+    "period_basis": "observation",
+    "checked_at": "2026-12-22",
+    "updated_at": "2026-12-22"
   }
 ]

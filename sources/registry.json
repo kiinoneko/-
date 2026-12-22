@@ -140,7 +140,7 @@
     "type": "official",
     "role": "evidence",
     "edition": "2025.10",
-    "checked_at": "2026-12-14"
+    "checked_at": "2026-12-22"
   },
   {
     "source_id": "S015",
@@ -1438,6 +1438,17 @@
     "type": "official",
     "role": "evidence",
     "edition": "2026",
+    "checked_at": "2026-12-22"
+  },
+  {
+    "source_id": "S132",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "太多線時刻表 多治見 可児・美濃太田方面",
+    "url": "https://railway.jr-central.co.jp/time-schedule/srch/_pdf/data/202603/taita_Tajimi_B_wh_d.pdf",
+    "type": "official",
+    "role": "evidence",
+    "edition": "202603 公開版（URL上の識別子）",
     "checked_at": "2026-12-22"
   }
 ]
