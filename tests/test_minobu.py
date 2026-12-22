@@ -87,3 +87,29 @@ class MinobuTest(TestCase):
                 result = trace(self.catalog, "jr-central", day,
                                "jr:JRS-000017", "jr:JRS-000300", ["jr:JRC-MINOBU"])
                 self.assertEqual(result["status"], "no_data")
+
+    def test_complete_line(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000017", "jr:JRS-000309", ["jr:JRC-MINOBU"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual(len(result["stations"]), 39)
+        self.assertEqual(
+            [(s["station_id"], s["name"]) for s in result["stations"][30:]],
+            list(zip([f"jr:JRS-{n:06d}" for n in range(301, 310)],
+                     "東花輪 小井川 常永 国母 甲斐住吉 南甲府 善光寺 金手 甲府".split()))
+        )
+        self.assertEqual(self.catalog.records["JRC-CC-COUNT"]["value"], 39)
+        for n in range(301, 310):
+            self.assertEqual(self.catalog.records[f"JRC-CC-{n}-NUMBERING-STATUS"]["value"],
+                             "not_shown")
+
+    def test_kofu_boundary_and_observation_dates(self):
+        row = self.catalog.records["JRC-CC-309-BOUNDARY"]
+        self.assertEqual(row["subject_id"], "jr:JRS-000309")
+        self.assertEqual(row["value"], "jr-east")
+        self.assertEqual(row["source_id"], "S135")
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000017", "jr:JRS-000309", ["jr:JRC-MINOBU"])
+                self.assertEqual(result["status"], "no_data")
