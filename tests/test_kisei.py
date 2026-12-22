@@ -1,0 +1,42 @@
+"""Verify the first source-dated Kisei section and shared station references."""
+from unittest import TestCase
+from analysis.catalog import Catalog
+from analysis.routes import trace
+
+
+class KiseiTest(TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.catalog = Catalog()
+
+    def test_kameyama_to_taki(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000108", "jr:JRS-000199", ["jr:JRC-KISEI"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual([s["name"] for s in result["stations"]],
+                         "亀山 下庄 一身田 津 阿漕 高茶屋 六軒 松阪 徳和 多気".split())
+        self.assertEqual([s["station_id"] for s in result["stations"]],
+                         ["jr:JRS-000108", "jr:JRS-000192", "jr:JRS-000193",
+                          "ise:tsu", *[f"jr:JRS-{n:06d}" for n in range(194, 200)]])
+        self.assertEqual(self.catalog.records["JRC-KSE-ROUTE-LENGTH-KM"]["value"], 180.2)
+        for key in ("108", "192", "193", "TSU", "194", "195", "196", "197", "198", "199"):
+            self.assertEqual(self.catalog.records[f"JRC-KSE-{key}-NUMBERING-STATUS"]["value"],
+                             "not_shown")
+
+    def test_connections_without_unverified_cross_route_trace(self):
+        for key, value in (("108-LINK-OUT", "jr:JRC-003"),
+                           ("108-LINK-IN", "jr:JRC-KISEI"),
+                           ("TSU-LINK-ISE", "ise:ise"),
+                           ("197-LINK", "jr:JRC-MEISHO"),
+                           ("199-LINK", "jr:JRC-SANGU")):
+            self.assertEqual(self.catalog.records[f"JRC-KSE-{key}"]["value"], value)
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000076", "jr:JRS-000199", ["jr:JRC-003", "jr:JRC-KISEI"])
+        self.assertEqual(result["status"], "no_data")
+
+    def test_observation_dates_not_extended(self):
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000108", "jr:JRS-000199", ["jr:JRC-KISEI"])
+                self.assertEqual(result["status"], "no_data")
