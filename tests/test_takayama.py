@@ -71,3 +71,25 @@ class TakayamaTest(TestCase):
                 result = trace(self.catalog, "jr-central", day,
                                "jr:JRS-000166", "jr:JRS-000175", ["jr:JRC-TAKAYAMA"])
                 self.assertEqual(result["status"], "no_data")
+
+    def test_full_jr_central_station_order_and_boundary(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000082", "jr:JRS-000185", ["jr:JRC-TAKAYAMA"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual(len(result["stations"]), 36)
+        self.assertEqual(len({row["station_id"] for row in result["stations"]}), 36)
+        self.assertEqual(
+            [row["name"] for row in result["stations"][25:]],
+            "高山 上枝 飛騨国府 飛騨古川 杉崎 飛騨細江 角川 坂上 打保 杉原 猪谷".split(),
+        )
+        self.assertEqual(self.catalog.records["JRC-TKY-185-BOUNDARY"]["value"], "jr-west")
+        self.assertEqual(self.catalog.records["JRC-TKY-185-BOUNDARY"]["source_id"], "S131")
+        self.assertEqual(self.catalog.records["JRC-TKY-ROUTE-LENGTH-KM"]["value"], 189.2)
+        self.assertEqual(self.catalog.records["JRC-TKY-COUNT"]["value"], 36)
+
+    def test_full_line_dates_not_extended(self):
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000175", "jr:JRS-000185", ["jr:JRC-TAKAYAMA"])
+                self.assertEqual(result["status"], "no_data")
