@@ -50,3 +50,24 @@ class TakayamaTest(TestCase):
                 result = trace(self.catalog, "jr-central", day,
                                "jr:JRS-000157", "jr:JRS-000166", ["jr:JRC-TAKAYAMA"])
                 self.assertEqual(result["status"], "no_data")
+
+    def test_extension_from_gifu_connects_at_gero(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000082", "jr:JRS-000175", ["jr:JRC-TAKAYAMA"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual(len(result["stations"]), 26)
+        self.assertEqual(
+            [(row["station_id"], row["name"]) for row in result["stations"][16:]],
+            list(zip(
+                [f"jr:JRS-{n:06d}" for n in range(166, 176)],
+                "下呂 禅昌寺 飛騨萩原 上呂 飛騨宮田 飛騨小坂 渚 久々野 飛騨一ノ宮 高山".split(),
+            )),
+        )
+        self.assertEqual([row["source_id"] for row in result["sources"]], ["S129"])
+
+    def test_takayama_extension_does_not_fill_other_dates(self):
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000166", "jr:JRS-000175", ["jr:JRC-TAKAYAMA"])
+                self.assertEqual(result["status"], "no_data")
