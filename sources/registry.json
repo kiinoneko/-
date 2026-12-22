@@ -1406,5 +1406,27 @@
     "type": "secondary",
     "role": "evidence",
     "checked_at": "2026-12-14"
+  },
+  {
+    "source_id": "S129",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "高山線時刻表 美濃太田",
+    "url": "https://railway.jr-central.co.jp/time-schedule/srch/_pdf/data/202603/takayama_Gero_C_wh_ud.pdf",
+    "type": "official",
+    "role": "evidence",
+    "edition": "202603 公開版（URL上の識別子）",
+    "checked_at": "2026-12-22"
+  },
+  {
+    "source_id": "S130",
+    "operator_id": "jr-central",
+    "publisher": "東海旅客鉄道株式会社",
+    "title": "移動等円滑化取組報告書（鉄道駅）",
+    "url": "https://company.jr-central.co.jp/_assets_company/_pdf/company/report/barrier-free/_pdf/2024-02.pdf",
+    "type": "official",
+    "role": "evidence",
+    "edition": "2024年度",
+    "checked_at": "2026-12-22"
   }
 ]
