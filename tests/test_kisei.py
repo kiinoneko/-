@@ -82,3 +82,28 @@ class KiseiTest(TestCase):
                 result = trace(self.catalog, "jr-central", day,
                                "jr:JRS-000209", "jr:JRS-000219", ["jr:JRC-KISEI"])
                 self.assertEqual(result["status"], "no_data")
+
+    def test_complete_jr_central_section(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000108", "jr:JRS-000230", ["jr:JRC-KISEI"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual(len(result["stations"]), 41)
+        self.assertEqual(len({s["station_id"] for s in result["stations"]}), 41)
+        self.assertEqual(
+            [(s["station_id"], s["name"]) for s in result["stations"][29:]],
+            list(zip([f"jr:JRS-{n:06d}" for n in range(219, 231)],
+                     "二木島 新鹿 波田須 大泊 熊野市 有井 神志山 紀伊市木 阿田和 紀伊井田 鵜殿 新宮".split())),
+        )
+        self.assertEqual(self.catalog.records["JRC-KSE-230-BOUNDARY"]["value"], "jr-west")
+        self.assertEqual(self.catalog.records["JRC-KSE-230-BOUNDARY"]["source_id"], "S131")
+        self.assertEqual(self.catalog.records["JRC-KSE-COUNT"]["value"], 41)
+        for n in range(220, 231):
+            self.assertEqual(self.catalog.records[f"JRC-KSE-{n}-NUMBERING-STATUS"]["value"],
+                             "not_shown")
+
+    def test_complete_section_no_other_dates(self):
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000108", "jr:JRS-000230", ["jr:JRC-KISEI"])
+                self.assertEqual(result["status"], "no_data")
