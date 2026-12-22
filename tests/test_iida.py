@@ -111,3 +111,24 @@ class IidaTest(TestCase):
                 result = trace(self.catalog, "jr-central", day,
                                "jr:JRS-000051", "jr:JRS-000347", ["jr:JRC-IIDA"])
                 self.assertEqual(result["status"], "no_data")
+
+    def test_fifth_section(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000051", "jr:JRS-000357", ["jr:JRC-IIDA"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual(len(result["stations"]), 49)
+        self.assertEqual(
+            [(s["station_id"], s["name"]) for s in result["stations"][39:]],
+            list(zip([f"jr:JRS-{n:06d}" for n in range(348, 358)],
+                     "中井侍 伊那小沢 鶯巣 平岡 為栗 温田 田本 門島 唐笠 金野".split()))
+        )
+        for n in range(348, 358):
+            self.assertEqual(self.catalog.records[f"JRC-CD-{n}-NUMBERING-STATUS"]["value"],
+                             "not_shown")
+
+    def test_fifth_section_observation_dates(self):
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000051", "jr:JRS-000357", ["jr:JRC-IIDA"])
+                self.assertEqual(result["status"], "no_data")
