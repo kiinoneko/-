@@ -36,3 +36,30 @@ python3 -m analysis trace --operator jr-central --on 2026-12-22 --from jr:JRS-00
 ## 未解決事項・次回
 
 駅別キロ程、IC、運賃、時刻、乗換条件は未登録。次回は関ノ宮〜伊勢奥津の7駅を候補に原典で確認する。
+
+## 第2区間（2026-12-22、全線完結）
+
+基準コミット `af80ca8bf2334c82ba5d06d8f3b13438e847b6f4`、確認済み1,469件、未検証455件、出典133件、82試験。公式路線図S014（2025.10版p.1）の駅名・順序を照合。伊勢川口の同日レコードを再利用し重複登録しない。
+
+| 順序 | 駅名 | 永続ID |
+| ---: | --- | --- |
+| 9 | 関ノ宮 | `jr:JRS-000247` |
+| 10 | 家城 | `jr:JRS-000248` |
+| 11 | 伊勢竹原 | `jr:JRS-000249` |
+| 12 | 伊勢鎌倉 | `jr:JRS-000250` |
+| 13 | 伊勢八知 | `jr:JRS-000251` |
+| 14 | 比津 | `jr:JRS-000252` |
+| 15 | 伊勢奥津 | `jr:JRS-000253` |
+
+松阪〜伊勢奥津は両端込み15旅客駅、43.5km（S015）。統計上の所属駅数とは区別する。
+
+確認済み23件追加（計1,492件）、未検証455件・出典133件維持、台帳検査と回帰84件合格。松阪〜伊勢奥津15駅の連続照会と亀山〜伊勢奥津22駅の横断照会を確認。
+
+```sh
+python3 -m analysis validate
+python3 -m unittest discover -s tests -q
+python3 -m analysis trace --operator jr-central --on 2026-12-22 --from jr:JRS-000197 --to jr:JRS-000253 --via jr:JRC-MEISHO
+python3 -m analysis trace --operator jr-central --on 2026-12-22 --from jr:JRS-000108 --to jr:JRS-000253 --via jr:JRC-KISEI --via jr:JRC-MEISHO
+```
+
+未解決事項は前区間と同様。次回は御殿場線の国府津起点から9〜10駅、既存参照ID・共同使用駅を照合する。
