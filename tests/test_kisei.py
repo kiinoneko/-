@@ -61,3 +61,24 @@ class KiseiTest(TestCase):
                 result = trace(self.catalog, "jr-central", day,
                                "jr:JRS-000199", "jr:JRS-000209", ["jr:JRC-KISEI"])
                 self.assertEqual(result["status"], "no_data")
+
+    def test_third_section_continuous_from_kameyama(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000108", "jr:JRS-000219", ["jr:JRC-KISEI"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual(len(result["stations"]), 30)
+        self.assertEqual(
+            [(s["station_id"], s["name"]) for s in result["stations"][19:]],
+            list(zip([f"jr:JRS-{n:06d}" for n in range(209, 220)],
+                     "梅ケ谷 紀伊長島 三野瀬 船津 相賀 尾鷲 大曽根浦 九鬼 三木里 賀田 二木島".split())),
+        )
+        for n in range(210, 220):
+            self.assertEqual(self.catalog.records[f"JRC-KSE-{n}-NUMBERING-STATUS"]["value"],
+                             "not_shown")
+
+    def test_third_section_no_other_dates(self):
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000209", "jr:JRS-000219", ["jr:JRC-KISEI"])
+                self.assertEqual(result["status"], "no_data")
