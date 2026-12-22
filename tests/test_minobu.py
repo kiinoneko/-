@@ -45,3 +45,24 @@ class MinobuTest(TestCase):
                 result = trace(self.catalog, "jr-central", day,
                                "jr:JRS-000017", "jr:JRS-000280", ["jr:JRC-MINOBU"])
                 self.assertEqual(result["status"], "no_data")
+
+    def test_second_section(self):
+        result = trace(self.catalog, "jr-central", "2026-12-22",
+                       "jr:JRS-000017", "jr:JRS-000290", ["jr:JRC-MINOBU"])
+        self.assertEqual(result["status"], "matched")
+        self.assertEqual(len(result["stations"]), 20)
+        self.assertEqual(
+            [(s["station_id"], s["name"]) for s in result["stations"][10:]],
+            list(zip([f"jr:JRS-{n:06d}" for n in range(281, 291)],
+                     "稲子 十島 井出 寄畑 内船 甲斐大島 身延 塩之沢 波高島 下部温泉".split()))
+        )
+        for n in range(281, 291):
+            self.assertEqual(self.catalog.records[f"JRC-CC-{n}-NUMBERING-STATUS"]["value"],
+                             "not_shown")
+
+    def test_second_section_observation_dates(self):
+        for day in ("2026-12-21", "2026-12-23"):
+            with self.subTest(day=day):
+                result = trace(self.catalog, "jr-central", day,
+                               "jr:JRS-000017", "jr:JRS-000290", ["jr:JRC-MINOBU"])
+                self.assertEqual(result["status"], "no_data")
